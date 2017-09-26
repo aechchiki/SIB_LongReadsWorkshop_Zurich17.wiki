@@ -1,0 +1,39 @@
+Welcome to the wiki of the **SIB training: Bioinformatics of Long Reads Sequencing 2017** !
+
+We wish you a happy hands-on session! 
+
+* Contributors
+* Practical Information 
+* Aim 
+* Introduction 
+  * Biological material 
+  * Pacific Biosciences: RSII
+  * Oxford Nanopore Technologies: MinION
+  * Checkpoint
+* How to connect to the computing platform 
+* Unix: useful tips
+* Hands on!
+  * File organisation 
+  * Get the data
+  * Read extraction 
+    * Introduction: generic HDF format
+    * PacBio HDF: *.h5    
+    * MinION HDF: fast5
+    * Checkpoint
+  * Genome assembly
+    * TODO @KamilSJaron
+  * Assessing quality of genome assembly
+    * TODO @KamilSJaron
+  * Transcriptome assembly
+    * Introduction: how to
+    * PacBio: the Iso-Seq pipeline
+    * MinION: error correcting 2D reads with Canu
+    * Checkpoint
+  * Assessing quality of transcriptome assembly
+    * Comparison to the reference transcriptome
+    * Checkpoint
+ * []
+ * Overview
+ * Acknowledgements
+
+Your feedback is important to us and greatly appreciated. 
