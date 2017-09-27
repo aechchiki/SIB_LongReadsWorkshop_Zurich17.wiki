@@ -3,7 +3,7 @@ Welcome to the wiki of the **SIB training: Bioinformatics of Long Reads Sequenci
 We wish you a happy hands-on session! 
 
 * [[Contributors|Contributors]]
-* Practical Information 
+* [[Practical Information | Practical Information]]
 * Aim 
 * Introduction 
   * Biological material 
