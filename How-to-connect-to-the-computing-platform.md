@@ -6,7 +6,7 @@ Each one of you will have access to your own container running on Amazon, so don
 
 # How to connect to the server
 
-You can connect to the cloud following these simple steps: 
+You can connect to the cloud following these steps: 
 1. type into your favorite browser: `localhost:IP-TODO`
 2. use these credentials: 
   * username: `training`
