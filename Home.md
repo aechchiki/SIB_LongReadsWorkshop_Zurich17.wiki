@@ -4,7 +4,7 @@ We wish you a happy hands-on session!
 
 * [[Contributors|Contributors]]
 * [[Practical Information | Practical Information]]
-* Aim 
+* [[Aim | Aim]]
 * Introduction 
   * Biological material 
   * Pacific Biosciences: RSII
