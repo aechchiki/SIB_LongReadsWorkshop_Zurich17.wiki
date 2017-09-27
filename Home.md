@@ -6,7 +6,7 @@ We wish you a happy hands-on session!
 * [[Practical Information | Practical Information]]
 * [[Aim | Aim]]
 * Introduction 
-  * Biological material 
+  * [[Biological material | Biological material]]
   * Pacific Biosciences: RSII
   * Oxford Nanopore Technologies: MinION
   * Checkpoint
