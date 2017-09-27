@@ -16,7 +16,7 @@ We wish you a happy hands-on session!
   * [[File organization | File organization]]
   * Get the data
   * Read extraction 
-    * Introduction: generic HDF format
+    * [[Introduction: generic HDF format | Generic HDF Format]]
     * PacBio HDF: *.h5    
     * MinION HDF: fast5
     * Checkpoint
