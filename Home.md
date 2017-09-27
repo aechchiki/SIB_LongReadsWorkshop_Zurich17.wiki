@@ -10,7 +10,7 @@ We wish you a happy hands-on session!
   * Pacific Biosciences: RSII
   * Oxford Nanopore Technologies: MinION
   * Checkpoint
-* How to connect to the computing platform 
+* [[How to connect to the computing platform || How to connect to the computing platform]]
 * Unix: useful tips
 * Hands on!
   * File organisation 
