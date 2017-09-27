@@ -13,7 +13,7 @@ We wish you a happy hands-on session!
 * [[How to connect to the computing platform | How to connect to the computing platform]]
 * [[Unix: useful tips | Unix: useful tips]]
 * Hands on!
-  * File organisation 
+  * [[File organization | File organization]]
   * Get the data
   * Read extraction 
     * Introduction: generic HDF format
