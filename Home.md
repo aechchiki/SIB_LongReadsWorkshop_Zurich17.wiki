@@ -34,6 +34,6 @@ We wish you a happy hands-on session!
     * Checkpoint
  * []
  * Overview
- * Acknowledgements
+ * [[Acknowledgements| Acknowledgements]]
 
 Your feedback is important to us and greatly appreciated. 
