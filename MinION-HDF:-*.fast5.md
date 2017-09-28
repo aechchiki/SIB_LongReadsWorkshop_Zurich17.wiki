@@ -8,7 +8,7 @@ The electric signal information is stored in `*.fast5` files (a type of HDF), on
 
 # Poretools: extract *.fastq from *.fast5
 
-You can extract the dataset you previously downloaded using [poretools](https://github.com/arq5x/poretools), a toolkit for working with sequencing data from MinION. The usage is detailed in the [documentation](https://poretools.readthedocs.io/en/latest/).
+We will practice extraction on RNA sequencing data. You can extract the dataset you previously downloaded using [poretools](https://github.com/arq5x/poretools), a toolkit for working with sequencing data from MinION. The usage is detailed in the [documentation](https://poretools.readthedocs.io/en/latest/).
 
 Good software generally comes with good documentation. To access the (not always comprehensive) command-line documentation, invoke the command using the `-h` / `--help` flag :
 
@@ -19,7 +19,7 @@ poretools --help
 If not otherwise specified, when a command is executed via interactive shell, output is written to stdout (standard output), which by default consists of the text terminal. To write the output to a file, use redirection with `>` ( greater-then) symbol:
 
 ```
-cd $minion
+cd $minion_rna
 poretools fastq <path/to/fast5/>*.fast5 > <poretools_out>.fastq
 ```
 
