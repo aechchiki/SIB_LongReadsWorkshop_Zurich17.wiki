@@ -14,7 +14,7 @@ In the `*.bax.h5`, you can find the basecalling information, alongside with meta
 This reads format is no longer used to store the basecalling information in newer instruments from PacBio, such as [Sequel](http://www.pacb.com/products-and-services/pacbio-systems/sequel/), in which data are stored in a [classical `*.bam` format](https://www.genomeweb.com/informatics/pacbio-unveils-plans-use-bam-format-sequence-data-user-community-weighs). However, all data produced by a RSII instrument will be still in the format `*.bas.h5` and `*.bax.h5` files, you are going to work with.
 
 
-# Poretools: extract *.fastq from *.bas.h5
+# Pbh5tools: extract *.fastq from *.bas.h5
 
 We will practice extraction on RNA sequencing data. We prepared a small [test dataset](TODO) to do this, as for downstream analysis we have already prepared a `*.fastq` dataset for you. 
 
