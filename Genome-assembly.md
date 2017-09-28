@@ -1,0 +1,25 @@
+# Genome assembly
+
+Genome assembly refers to a process of recreation of genomic sequence out of sequencing reads.
+First assemblers were parsing read by read trying to extend the sequence with a greedy approach.
+This has approach has been abandoned and replaced by employing graphs for representation of relationships between sequencing reads before interpretation of graph.
+Dependent on the type of a graph used, assembly methods are categorized to two families :
+
+  * De Brujin graph based assemblers - each read is decomposed to kmers, every edge in a graph is a kmer and every more is a k-1-mer overlap between kmers. This approach is mostly used for short read assembly; examples : ABySS, SOAPdenovo2, SPAdes
+  * OLC assemblers, based on string graphs<sup>[[1|https://doi.org/10.1093/bioinformatics/bti1114]]</sub>, where each vertex in a read and each edge is an overlap between two reads. This is the approach mostly used for long read assembly; Examples :  Celera, Falcon, SGA, mira
+
+## OLC assembly
+
+is composed of three steps :
+
+1. Overlap - build a string graph of pair-wise overlaps of sequencing reads
+2. Layout - simplify graph and find a path through it
+3. Consensus - calculate a consensus sequence on every position of assembly
+
+The Overlap step is computationally very intensive, naively it is a quadratic problem,
+even though there are algorithms solving it in a linear time<sup>[[2|http://www.genome.org/cgi/doi/10.1101/gr.126953.111]]</sup>.
+
+The layout is the step ...
+
+The aim of consensus step to create a consensus nucleotide sequence,
+otherwise the final assembly would have approximately error rate of raw reads. One of the assemblers we will use (Miniasm) skips this step to speed up the process.
