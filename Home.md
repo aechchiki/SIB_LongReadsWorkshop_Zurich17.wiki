@@ -29,7 +29,7 @@ We wish you a happy hands-on session!
     * [[ Completeness metrics | completeness-metrics ]]
     * [[ Reference-based metrics | reference-based-metrics ]]
   * Transcriptome assembly
-    * Introduction: how to
+    * [[Introduction | Transcriptome assembly: introduction]]
     * PacBio: the Iso-Seq pipeline
     * MinION: error correcting 2D reads with Canu
     * Checkpoint
