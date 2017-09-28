@@ -6,11 +6,11 @@ This has approach has been abandoned and replaced by employing graphs for repres
 Dependent on the type of a graph used, assembly methods are categorized to two families :
 
   * De Brujin graph based assemblers - each read is decomposed to kmers, every edge in a graph is a kmer and every more is a k-1-mer overlap between kmers. This approach is mostly used for short read assembly; examples : ABySS, SOAPdenovo2, SPAdes
-  * OLC assemblers, based on string graphs<sup>[[1|https://doi.org/10.1093/bioinformatics/bti1114]]</sub>, where each vertex in a read and each edge is an overlap between two reads. This is the approach mostly used for long read assembly; Examples :  Celera, Falcon, SGA, mira
+  * OLC assemblers, based on string graphs<sup>[[1|https://doi.org/10.1093/bioinformatics/bti1114]]</sup>, where each vertex in a read and each edge is an overlap between two reads. This is the approach mostly used for long read assembly; Examples :  Celera, Falcon, SGA, mira
 
 ## OLC assembly
 
-is composed of three steps :
+OLC stands for three steps of assembly :
 
 1. Overlap - build a string graph of pair-wise overlaps of sequencing reads
 2. Layout - simplify graph and find a path through it

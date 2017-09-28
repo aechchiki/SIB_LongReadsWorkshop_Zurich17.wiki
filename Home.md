@@ -21,7 +21,7 @@ We wish you a happy hands-on session!
     * [[PacBio HDF: *.h5 | PacBio HDF: *.h5]]
     * [[Checkpoint | Checkpoint: reads extraction]]
   * [[ Genome assembly | Genome assembly ]]
-    * [[ Choice of assembler | Choice of assembler ]]
+    * [[ Choice of assembler | Choice-of-assembler ]]
     * [[ Miniasm | assembly-miniasm ]]
     * [[ Canu | assembly-canu ]]
   * Assessing quality of genome assembly
