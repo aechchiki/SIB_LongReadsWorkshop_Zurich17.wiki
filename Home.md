@@ -1,11 +1,11 @@
 Welcome to the wiki of the **SIB training: Bioinformatics of Long Reads Sequencing 2017** !
 
-We wish you a happy hands-on session! 
+We wish you a happy hands-on session!
 
 * [[Contributors|Contributors]]
 * [[Practical Information | Practical Information]]
 * [[Aim | Aim]]
-* Introduction 
+* Introduction
   * [[Biological material | Biological material]]
   * Pacific Biosciences: RSII
   * Oxford Nanopore Technologies: MinION
@@ -15,15 +15,19 @@ We wish you a happy hands-on session!
 * Hands on!
   * [[File organization | File organization]]
   * Get the data
-  * Read extraction 
+  * Read extraction
     * [[Introduction: generic HDF format | Generic HDF Format]]
     * [[MinION HDF: *.fast5 | MinION HDF: *.fast5]]
     * [[PacBio HDF: *.h5 | PacBio HDF: *.h5]]
     * [[Checkpoint | Checkpoint: reads extraction]]
-  * Genome assembly
-    * TODO @KamilSJaron
+  * [[ Genome assembly | Genome assembly ]]
+    * [[ Choice of assembler | Choice of assembler ]]
+    * [[ Miniasm | assembly-miniasm ]]
+    * [[ Canu | assembly-canu ]]
   * Assessing quality of genome assembly
-    * TODO @KamilSJaron
+    * [[ Continuity metrics | continuity-metrics ]]
+    * [[ Completeness metrics | completeness-metrics ]]
+    * [[ Reference-based metrics | reference-based-metrics ]]
   * Transcriptome assembly
     * Introduction: how to
     * PacBio: the Iso-Seq pipeline
@@ -36,5 +40,4 @@ We wish you a happy hands-on session!
  * Overview
  * [[Acknowledgements| Acknowledgements]]
 
-Your feedback is important to us and greatly appreciated. 
- 
+Your feedback is important to us and greatly appreciated.
