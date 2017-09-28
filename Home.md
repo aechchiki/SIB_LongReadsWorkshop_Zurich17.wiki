@@ -18,7 +18,7 @@ We wish you a happy hands-on session!
   * Read extraction 
     * [[Introduction: generic HDF format | Generic HDF Format]]
     * [[PacBio HDF: *.h5 | PacBio HDF: *.h5]]
-    * MinION HDF: fast5
+    * [[MinION HDF: *.fast5 | MinION HDF: *.fast5]]
     * Checkpoint
   * Genome assembly
     * TODO @KamilSJaron
