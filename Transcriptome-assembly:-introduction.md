@@ -4,10 +4,10 @@ For PacBio, a pipeline for transcriptome anaylsis is available, established and 
 
 In this tutorial, we will give you an overview of the Iso-Seq method for PacBio RNA-seq data and a glance of error correction on MinION RNA-seq data, using the error correction step from Canu.
 
-# Next 
+# Next
 
 Go to: Home
 
 Go to: PacBio transcriptome with Iso-Seq
 
-Go to: MinION transcriptome 
+Go to: MinION transcriptome
