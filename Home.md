@@ -32,7 +32,7 @@ We wish you a happy hands-on session!
     * [[Introduction | Transcriptome assembly: introduction]]
     * [[PacBio: the Iso-Seq pipeline | PacBio: the Iso-Seq pipeline]]
     * [[MinION: error correcting 2D reads with Canu | MinION: error correcting 2D reads with Canu]]
-    * [[Checkpoint | Checkpoint: transcriptome assembly]
+    * [[Checkpoint | Checkpoint: transcriptome assembly]]
   * Assessing quality of transcriptome assembly
     * Comparison to the reference transcriptome
     * Checkpoint
