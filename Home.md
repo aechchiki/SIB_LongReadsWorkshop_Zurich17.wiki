@@ -36,7 +36,9 @@ We wish you a happy hands-on session!
   * Assessing quality of transcriptome assembly
     * Comparison to the reference transcriptome
     * Checkpoint
- * []
+ * [[Post-assembly steps|Post-assembly-steps]]
+    * [[Long-range scaffolding]]
+    * [[Anchoring contigs/scaffolds|Anchoring-contigs/scaffolds]]
  * Overview
  * [[Acknowledgements| Acknowledgements]]
 
