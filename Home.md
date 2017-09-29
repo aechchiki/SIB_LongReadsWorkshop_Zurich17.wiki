@@ -25,9 +25,9 @@ We wish you a happy hands-on session!
     * [[ Miniasm | assembly-miniasm ]]
     * [[ Canu | assembly-canu ]]
   * Assessing quality of genome assembly
+    * [[ Reference-based metrics | reference-based-metrics ]]
     * [[ Continuity metrics | continuity-metrics ]]
     * [[ Completeness metrics | completeness-metrics ]]
-    * [[ Reference-based metrics | reference-based-metrics ]]
   * Transcriptome assembly
     * [[Introduction | Transcriptome assembly: introduction]]
     * [[PacBio: the Iso-Seq pipeline | PacBio: the Iso-Seq pipeline]]

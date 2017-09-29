@@ -1,0 +1,16 @@
+# Reference based quality metrics
+
+In the ideal case, we have available reference genome we can use to evaluate how correct our assembly is. Very straightforward tool that allows integrated comparison of multiple assemblies to known reference is called `quast`.
+
+Another option would be to align the assembly to reference using one of the whole genome aliging tools like Mumer, LAST or Minimap2.
+
+### Quast
+
+To run `quast` withing this docker image you will need to run it with root access (sudo)
+
+```
+sudo quast.py -o <name of output dir>
+  -R <path to reference genome>
+  <path to Canu assembly>
+  <path to Miniasm assembly>
+```
