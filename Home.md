@@ -38,7 +38,7 @@ We wish you a happy hands-on session!
     * Checkpoint
  * [[Post-assembly steps|Post-assembly-steps]]
     * [[Long-range scaffolding]]
-    * [[Anchoring contigs/scaffolds|Anchoring-contigs/scaffolds]]
+    * [[Anchoring contigs/scaffolds using linkage maps|Anchoring-contigs/scaffolds]]
  * Overview
  * [[Acknowledgements| Acknowledgements]]
 
