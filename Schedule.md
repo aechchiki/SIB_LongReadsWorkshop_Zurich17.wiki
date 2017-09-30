@@ -17,7 +17,7 @@ In this session, the participants will familiarize with the raw long reads, lear
 ## October 6th
 
 ### Description
-In this session, participants will interpret assemblies they have computed on the first day, learning how to assess quality of a genome assembly and run downstream analysis. 
+In this session, the participants will interpret assemblies they have computed on the first day, learning how to assess quality of a genome assembly and run downstream analysis. 
 
 ### Approximate schedule
 
