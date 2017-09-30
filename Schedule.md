@@ -26,5 +26,5 @@ In this session, participants will interpret assemblies they have computed on th
 * 10:00 - 10:15 --- Coffee break.
 * 10:15 - 11:00 --- Daniel: Post-genome assembly steps.
 * 11:00 - 11:15 --- Coffee break.
-* 11:15 - 12:15 --- Amina: Assessing quality of transcriptome assembly, Post-assembly steps.
+* 11:15 - 12:15 --- Amina: Post-transcriptome assembly steps.
 * 12:15 - 12:30 --- Daniel: General overview.
