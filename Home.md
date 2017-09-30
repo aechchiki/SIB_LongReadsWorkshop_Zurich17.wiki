@@ -4,8 +4,9 @@ We wish you a happy hands-on session!
 
 * [[Contributors|Contributors]]
 * [[Practical Information | Practical Information]]
-* [[Schedule & Aim| Schedule]]
+* [[Schedule | Schedule]]
 * Introduction
+  * [[Aim|Aim]] 
   * [[Biological material | Biological material]]
   * Pacific Biosciences: RSII
   * Oxford Nanopore Technologies: MinION
