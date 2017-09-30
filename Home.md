@@ -30,7 +30,7 @@ We wish you a happy hands-on session!
     * [[ Completeness metrics | completeness-metrics ]]
   * [[Post-assembly steps|Post-assembly-steps]]
     * [[Long-range scaffolding]]
-    * [TUTORIAL: Anchoring contigs/scaffolds using linkage maps|Anchoring-contigs/scaffolds-using-linkage-maps]]
+    * [[TUTORIAL: Anchoring contigs/scaffolds using linkage maps|Anchoring-contigs/scaffolds-using-linkage-maps]]
   * Transcriptome assembly
     * [[Introduction | Transcriptome assembly: introduction]]
     * [[PacBio: the Iso-Seq pipeline | PacBio: the Iso-Seq pipeline]]
