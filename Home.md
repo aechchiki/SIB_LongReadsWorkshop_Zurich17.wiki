@@ -8,7 +8,7 @@ We wish you a happy hands-on session!
 * Introduction
   * [[Aim|Aim]] 
   * [[Biological material | Biological material]]
-  * Pacific Biosciences: RSII
+  * [[Pacific Biosciences: RSII | Pacific Biosciences: RSII]]
   * Oxford Nanopore Technologies: MinION
   * Checkpoint
 * [[How to connect to the computing platform | How to connect to the computing platform]]
