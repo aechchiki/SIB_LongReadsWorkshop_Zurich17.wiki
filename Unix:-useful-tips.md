@@ -19,7 +19,7 @@ $ pwd
 /home/<username>  
 ```
 
-You create a new directory, you can use the command `mkdir`: this will create a new folder from within your current folder, unless otherwise specified.
+To create a new directory, you can use the command `mkdir`: this will create a new folder from within your current folder, unless otherwise specified.
 
 ```
 mkdir <foldername>            # will create <foldername> with absolute path: /home/<username>/<foldername>
