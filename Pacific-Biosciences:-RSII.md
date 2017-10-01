@@ -6,9 +6,9 @@ The RSII is a sequencing instrument providing long reads, and commercialized by 
 
 # The sequencing technology
 
-Sequencing calls on the PacBio RSII platform are based on the optical detection of the incorporation of phospholinked nucleotide, in form of a movie. 
-
 Here you can find a [video](https://youtu.be/v8p4ph2MAvI) briefly explaining the technology. 
+
+Sequencing calls on the PacBio RSII platform are based on the optical detection of the incorporation of phospholinked nucleotide, in form of a movie. 
 
 This is the principle behind the SMRT (Single Molecule Real Time) sequencing, and happens in tiny ZMWs microwells (Zero Mode Waveguides) directly on the sequencing flowcell (SMRTcell): 
 
