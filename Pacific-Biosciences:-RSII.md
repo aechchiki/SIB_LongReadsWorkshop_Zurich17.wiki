@@ -2,7 +2,7 @@
 
 The RSII is a sequencing instrument providing long reads, and commercialized by PacBio:  
 
-![PacBio RSII](https://cnafinance.com/wp-content/uploads/2015/10/Pacific-Biosciences-of-California-PACB-Stock-News.jpg)
+![PacBio RSII](https://cnafinance.com/wp-content/uploads/2015/10/Pacific-Biosciences-of-California-PACB-Stock-News.jpg | width=100)
 
 # The sequencing technology
 
