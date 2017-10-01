@@ -15,7 +15,6 @@ We wish you a happy hands-on session!
 * [[Unix: useful tips | Unix: useful tips]]
 * Hands on!
   * [[File organization | File organization]]
-  * [[Get the data | Get the data]]
   * Read extraction
     * [[Introduction: generic HDF format | Generic HDF Format]]
     * [[MinION HDF: *.fast5 | MinION HDF: *.fast5]]
