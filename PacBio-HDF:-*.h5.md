@@ -1,8 +1,6 @@
 # How raw data is generated
 
-Sequencing calls on a PacBio RSII platform are based on the optical detection of the incorporation of a single phospholinked (type of) nucleotide. This is essentially the SMRT (Single Molecule Real Time) sequencing chemistry, and happens in ZMWs microwells (Zero Mode Waveguides) on the bottom of the flowcell (SMRTcell). At the bottom of ZMWs, a natural polymerase incorporates complementary bases to a DNA/cDNA fragment. 
-
-Intuitively, the basecalling is done according to the corresponding base-level incorporation *events*, calculated based on the type of fluorescent dye (unique per nucleotide), over time. 
+In [[PacBio sequencing | Pacific Biosciences: RSII]], the basecalling is done according to the corresponding base-level incorporation *events*, calculated based on the type of fluorescent dye (unique per nucleotide), over time. 
 
 Optical raw data per SMRTcell is stored in a `*.bas.h5` (a type of HDF) and three associated `*.bax.h5` (each one containing a consecutive part of the nucleotide incorporation movie). 
 
