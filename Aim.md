@@ -1,7 +1,7 @@
 The aim of this practical session is to get your hands on real data (DNA/RNA) generated from two long-reads sequencing platforms: 
 
 * Oxford Nanopore (ONT) [MinION](https://nanoporetech.com/products/minion)
-* Pacific Biosciences (PacBio) [RSII](http://www.pacb.com/products-and-services/pacbio-systems/rsii/).
+* Pacific Biosciences (PacBio) [RSII](http://www.pacb.com/products-and-services/pacbio-systems/rsii/)
 
 At the end of this practical, you should be able to: 
 
