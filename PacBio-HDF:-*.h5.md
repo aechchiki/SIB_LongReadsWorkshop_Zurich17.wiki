@@ -11,15 +11,21 @@ In the `*.bax.h5`, you can find the basecalling information, alongside with meta
 
 This reads format is no longer used to store the basecalling information in newer instruments from PacBio, such as [Sequel](http://www.pacb.com/products-and-services/pacbio-systems/sequel/), in which data are stored in a [classical `*.bam` format](https://www.genomeweb.com/informatics/pacbio-unveils-plans-use-bam-format-sequence-data-user-community-weighs). However, all data produced by a RSII instrument will be still in the format `*.bas.h5` and `*.bax.h5` files, you are going to work with.
 
+# OPTIONAL
 
-# Pbh5tools: extract *.fastq from *.bas.h5
+We will practice extraction on RNA sequencing data. This step is **NOT** compulsory, and will take some time for the download on your machine, but you are welcome to try it. Don't worry, it won't affect the final outcome of this TP, as we already pre-processed data and will provide a link to the `*.fastq` for assemblies computation. 
 
-We will practice extraction on RNA sequencing data. We prepared a small [test dataset](TODO) to do this, as for downstream analysis we have already prepared a `*.fastq` dataset for you. 
+## Download the data
 
 ```
 mkdir $pacbio_rna/test && cd $pacbio_rna/test
-wget TODO
+wget https://drive.switch.ch/index.php/s/GWPawZQIl18xsKt/download -O s1_p0.1.bax.h5.gz
+wget https://drive.switch.ch/index.php/s/E2b6AUXtFv5UfVV/download -O s1_p0.2.bax.h5.gz
+wget https://drive.switch.ch/index.php/s/CHAlwWD23vcjI6T/download -O s1_p0.3.bax.h5.gz
+wget https://drive.switch.ch/index.php/s/jogtBHHmlJJMiYa/download -O s1_p0.bas.h5.gz
 ```
+
+## Pbh5tools: extract *.fastq from *.bas.h5
 
 You can extract this dataset using [pbh5tools](https://github.com/PacificBiosciences/pbh5tools), a set of python scripts to extract fasta/q from `*.h5` reads. The usage is detailed in the [documentation](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst). You will need [`bash5tools.py`](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst#tool-bash5toolspy) script to extract the reads in `*.fastq` format.
 
