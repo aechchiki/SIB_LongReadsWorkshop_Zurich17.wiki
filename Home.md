@@ -24,6 +24,7 @@ We wish you a happy hands-on session!
     * [[ Choice of assembler | Choice-of-assembler ]]
     * [[ TUTORIAL: assembly using Miniasm | assembly-miniasm ]]
     * [[ TUTORIAL: assembly using Canu | assembly-canu ]]
+    * [[ Polishing | polishing ]]
   * Assessing quality of genome assembly
     * [[ TUTORIAL: Reference-based metrics | reference-based-metrics ]]
     * [[ Continuity metrics | continuity-metrics ]]
@@ -37,7 +38,7 @@ We wish you a happy hands-on session!
   * Assessing quality of transcriptome assembly
     * Comparison to the reference transcriptome
     * Checkpoint
- * [[Post-assembly steps|Post-assembly-steps]]
+  * [[Post-assembly steps|Post-assembly-steps]]
     * [[Long-range scaffolding]]
     * [[TUTORIAL: Anchoring contigs/scaffolds using linkage maps|Anchoring-contigs/scaffolds-using-linkage-maps]]
  * Overview
