@@ -1,5 +1,3 @@
-# Completeness metrics
-
 The idea here is to build approximate set of expected genes that can be found in assembly.
 The very first approach [Cegma](http://korflab.ucdavis.edu/datasets/cegma/) have identified a dataset of ultra conserved eukaryotic genes that was used as set of genes that should be identified in every Eukaryotic assembly. This software is no longer supported, it has been replaced by BUSCO. Developers of BUSCO provide set of conserved single-copy genes for several major taxonomic groups.
 The conserved genes in BUSCO are defined as genes that are shared in a unique copy at least by 90% of species in a taxa, which help sets to be rather big.

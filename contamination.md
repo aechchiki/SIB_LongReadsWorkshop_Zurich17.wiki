@@ -1,5 +1,3 @@
-## Contamination
-
 In many cases, the isolation of DNA from one organism impossible.
 In these cases it is important to remove contaminants from the assembly.
 

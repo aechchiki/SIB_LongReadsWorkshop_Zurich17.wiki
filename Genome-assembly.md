@@ -1,5 +1,3 @@
-# Genome assembly
-
 Genome assembly refers to a process of recreation of genomic sequence out of sequencing reads.
 First assemblers were parsing read by read trying to extend the sequence with a greedy approach.
 This has approach has been abandoned and replaced by employing graphs for representation of relationships between sequencing reads before interpretation of graph.

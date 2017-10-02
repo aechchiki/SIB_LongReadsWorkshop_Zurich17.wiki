@@ -1,5 +1,3 @@
-# Reference based quality metrics
-
 In the ideal case, we have available reference genome we can use to evaluate how correct our assembly is. Very straightforward tool that allows integrated comparison of multiple assemblies to known reference is called `quast`.
 
 Another option would be to align the assembly to reference using one of the whole genome aliging tools like Mumer, LAST or Minimap2.

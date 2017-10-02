@@ -1,5 +1,3 @@
-### Assembly with miniasm
-
 Miniasm is an OLC assembler, that is actually not performing Consensus (C) step and Overlap (O) of reads is expected to be provided on input, therefore Miniasm is only the Layout (L) step.
 
 To compute Overlaps between reads using program `minimap2` :

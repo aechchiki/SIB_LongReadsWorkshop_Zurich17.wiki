@@ -1,5 +1,3 @@
-### Assembly using Canu
-
 Choose the appropriate parameters to run Canu:
 
 ```

@@ -1,5 +1,3 @@
-# Continuity metrics
-
 A very popular metrics used to evaluate assemblies is a wighted median of contig sizes, called N50. It represents a size of smallest contig in a set of contigs covering at least half of genome :
 
 TODO ADD N50 plot
