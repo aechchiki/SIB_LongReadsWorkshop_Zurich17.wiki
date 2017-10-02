@@ -22,10 +22,10 @@ We wish you a happy hands-on session!
     * [[Checkpoint | Checkpoint: reads extraction]]
   * [[ Genome assembly | Genome assembly ]]
     * [[ Choice of assembler | Choice-of-assembler ]]
-    * [[ Miniasm | assembly-miniasm ]]
-    * [[ Canu | assembly-canu ]]
+    * [[ TUTORIAL: assembly using Miniasm | assembly-miniasm ]]
+    * [[ TUTORIAL: assembly using Canu | assembly-canu ]]
   * Assessing quality of genome assembly
-    * [[ Reference-based metrics | reference-based-metrics ]]
+    * [[ TUTORIAL: Reference-based metrics | reference-based-metrics ]]
     * [[ Continuity metrics | continuity-metrics ]]
     * [[ Completeness metrics | completeness-metrics ]]
     * [[ Contamination | contamination ]]

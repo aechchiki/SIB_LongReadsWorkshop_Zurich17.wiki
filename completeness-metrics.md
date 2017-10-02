@@ -7,9 +7,3 @@ However, at the same time it means that identification of all of them in a singl
 
 Note that genes are supposed to be in a single copy.
 Therefore extensive amount of genes identified as duplicated might be a good indication of partial of complete separation of haplotypes in the assembly.
-
-## Contamination
-
-In many cases, the isolation of DNA from one organism impossible. In these cases it is important to remove contaminants from assembly.
-
-One approach [Blobology](https://github.com/blaxterlab/blobology), second is [Anvi’o](http://merenlab.org/software/anvio/).
