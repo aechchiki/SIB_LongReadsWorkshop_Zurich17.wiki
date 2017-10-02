@@ -28,6 +28,7 @@ We wish you a happy hands-on session!
     * [[ Reference-based metrics | reference-based-metrics ]]
     * [[ Continuity metrics | continuity-metrics ]]
     * [[ Completeness metrics | completeness-metrics ]]
+    * [[ Contamination | contamination ]]
   * Transcriptome assembly
     * [[Introduction | Transcriptome assembly: introduction]]
     * [[PacBio: the Iso-Seq pipeline | PacBio: the Iso-Seq pipeline]]
