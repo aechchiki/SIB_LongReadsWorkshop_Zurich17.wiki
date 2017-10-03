@@ -11,6 +11,17 @@ In this tutorial we will run through a short example using the yellow catfish [T
 
 2. Now we will download some data to work with
 
+``wget https://www.dropbox.com/s/b497bi2b594m6fp/ALLMAPS-testdata.zip``  
+``unzip ALLMAPS-testdata.zip``  
+``cd ALLMAPS-testdata``  
+``ls``
+
+3. In this folder we have several files (you can take a look inside using ``less`` if you want):
+* scaffolds.fasta - The file containing the sequence assembly scaffolds
+* JMMale.csv - the alignment locations of the markers in the male linkage map "JMMale"
+* JMFemale.csv - the alignment locations of the markers in the male linkage map "JMFemale"
+* JM-2.bed - the merged alignment locations file
+* weights.txt - the "weights" of the maps, i.e. which map to use for the correct number of linkage groups in the maps.
 
 
 
