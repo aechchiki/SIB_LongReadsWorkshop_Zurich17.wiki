@@ -6,6 +6,13 @@ Sequencing calls on a MinION platform are based on the detection of electric sig
 
 The electric signal information is stored in `*.fast5` files (a type of HDF), one `*.fast5` file per sequenced molecule. Basecalling is then achieved using algorithms based on HMM (Hidden Markov Model) or RNN (Recurrent Neural Nets). This is done by specialized software, which can be run locally (e.g., using [Albacore](https://nanoporetech.com/about-us/news/new-basecaller-now-performs-raw-basecalling-improved-sequencing-accuracy?utm_content=59855973&utm_medium=social&utm_source=twitter) for local basecalling directly from raw data) or on the ONT cloud (e.g., using [Metrichor](https://metrichor.com/) for basecalling through a step of *event detection*). The basecaller produces then one file per read, in pass/fail category if the basecalling was respectively successfull or not, including info about the nature of the read (template/complement/consensus 2D).
 
+Get the data:
+
+```
+cd $minion_rna
+wget https://drive.switch.ch/index.php/s/184F1Pc5LO3lczS/download
+```
+
 # Poretools: extract fastq from fast5
 
 We will practice extraction on RNA sequencing data. You can extract the dataset you previously downloaded using [poretools](https://github.com/arq5x/poretools), a toolkit for working with sequencing data from MinION. The usage is detailed in the [documentation](https://poretools.readthedocs.io/en/latest/).
@@ -19,7 +26,6 @@ poretools --help
 If not otherwise specified, when a command is executed via interactive shell, output is written to stdout (standard output), which by default consists of the text terminal. To write the output to a file, use redirection with `>` ( greater-then) symbol:
 
 ```
-cd $minion_rna
 poretools fastq <path/to/fast5/>*.fast5 > <poretools_out>.fastq
 ```
 
