@@ -24,3 +24,13 @@ awk '/^S/{print ">"$2"\n"$3}' <contigs.gfa> | fold > <contigs.fa>
 [Racon](https://github.com/isovic/racon) is a fast, stand alone module for computing consensus step of genome assembly. This module was build with OL steps expected to be computed by Minimap and Miniasm respectively. Using this three programs approaches very closely in quality the state of art assembly methods, but the computational speed in several orders of magnitude faster.
 
 In this tutorial we do not cover Racon, however, this might be the solution for enormous plant genomes, or project where a huge amount of genomes are sequenced.
+
+# Next
+
+Go to [[ Table of content | Home#table-of-content ]]
+
+Go to tutorial [[ assembly using Miniasm | Assembly miniasm ]]
+
+Go to tutorial [[ assembly using Canu | Assembly canu ]]
+
+Finish this section, go to [[ Checkpoint | Checkpoint:-genome-assemnly ]]

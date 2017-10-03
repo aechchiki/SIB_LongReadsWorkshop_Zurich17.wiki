@@ -24,3 +24,11 @@ The output directory contains many files. The most interesting ones are:
 - `*.contigs.fasta` : file containing everything that could be assembled and is part of the primary assembly
 
 � How many contigs were produced? Does the total size seem to match your expectations?
+
+# Next
+
+Go to [[ Table of content | Home#table-of-content ]]
+
+Go to tutorial [[ assembly using Miniasm | Assembly miniasm ]]
+
+Finish this section, go to [[ Checkpoint | Checkpoint:-genome-assemnly ]]
