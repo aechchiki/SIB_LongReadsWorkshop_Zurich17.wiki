@@ -36,8 +36,8 @@ gzip -9 <prefix>.fastq
 
 # Next
 
-Go to: [[ Table of content | Home#table-of-content ]]
+Go to [[ Table of content | Home#table-of-content ]]
 
-Go to: [[ Extraction of MinION reads | MinION-HDF:fast5 ]]
+Go to next tutorial [[ Extraction of MinION reads | MinION-HDF:-fast5 ]]
 
-Go to: [[ Checkpoint | Checkpoint:-reads-extraction ]]
+Finish this section, go to [[ Checkpoint | Checkpoint:-reads-extraction ]]

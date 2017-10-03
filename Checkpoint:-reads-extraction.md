@@ -4,7 +4,7 @@ This is a self checkpoint.
 
 # Reads extraction: MinION
 
-You should be able to answer these questions if you successfully completed [[this | MinION HDF: *.fast5]] subsection.
+You should be able to answer these questions if you successfully completed tutorial [[ Extraction of MinION reads | MinION HDF: fast5]].
 
 * Are you familiar with the fastq format? What does each line correspond to? [Hint](https://en.wikipedia.org/wiki/FASTQ_format)
 
@@ -19,8 +19,14 @@ You should be able to answer these questions if you successfully completed [[thi
 
 # Reads extraction: PacBio
 
-You should be able to answer these questions if you successfully completed [[this | PacBio HDF: *.h5]] subsection.
+You should be able to answer these questions if you successfully completed tutorial [[ Extraction of PacBio reads | PacBio HDF: h5 ]] subsection.
 
 * How many reads are in your dataset? From how many flowcells?
 
-* How are these reads called according to the PacBio terminology? [Hint](http://files.pacb.com/software/smrtanalysis/2.2.0/doc/smrtportal/help/!SSL!/Webhelp/Portal_PacBio_Glossary.htm) 
+* How are these reads called according to the PacBio terminology? [Hint](http://files.pacb.com/software/smrtanalysis/2.2.0/doc/smrtportal/help/!SSL!/Webhelp/Portal_PacBio_Glossary.htm)
+
+# Next
+
+Go to [[ Table of content | Home#table-of-content ]]
+
+Go to next section : [[ Genome assembly | Genome assembly ]]

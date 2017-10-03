@@ -1,6 +1,6 @@
 # How raw data is generated
 
-Sequencing calls on a MinION platform are based on the detection of electric signal recorded through the nanopores of the flowcell, as the DNA/RNA fragment pass through it. Signal measurements are called *events*. The nature of the event depends on the nature of the nucleobases of the fragment entering the pore at a given time. Thus, the change of signal through time reflects the changes in nucleotide composition as the fragment passes through. 
+Sequencing calls on a MinION platform are based on the detection of electric signal recorded through the nanopores of the flowcell, as the DNA/RNA fragment pass through it. Signal measurements are called *events*. The nature of the event depends on the nature of the nucleobases of the fragment entering the pore at a given time. Thus, the change of signal through time reflects the changes in nucleotide composition as the fragment passes through.
 
 # Content of *.fast5 files
 
@@ -30,8 +30,10 @@ gzip -9 <poretools_out>.fastq
 zcat <poretools_out>.fastq.gz | head
 ```
 
-# Next 
+# Next
 
-Go to: Checkpoint
+Go to [[ Table of content | Home#table-of-content ]]
 
-Go to: Home
+Go to next tutorial [[ Extraction of PacBio reads | PacBio-HDF:-h5 ]]
+
+Finish this section, go to [[ Checkpoint | Checkpoint:-reads-extraction ]]

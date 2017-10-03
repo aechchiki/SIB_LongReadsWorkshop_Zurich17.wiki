@@ -25,8 +25,8 @@ Go to: [[ Start tutorial | Introduction ]]
   * Get the data
   * Read extraction
     * [[ Introduction: generic HDF format | Generic HDF Format ]]
-    * [[ TUTORIAL: MinION HDF: fast5 | MinION HDF: fast5 ]]
-    * [[ TUTORIAL: PacBio HDF: h5 | PacBio HDF: h5 ]]
+    * [[ TUTORIAL: Extraction of MinION reads | MinION HDF: fast5 ]]
+    * [[ TUTORIAL: Extraction of PacBio reads | PacBio HDF: h5 ]]
     * [[ Checkpoint | Checkpoint: reads extraction ]]
   * [[ Genome assembly | Genome assembly ]]
     * [[ Choice of assembler | Choice of assembler ]]

@@ -19,7 +19,17 @@ OLC stands for three steps of assembly :
 The Overlap step is computationally very intensive, naively it is a quadratic problem,
 even though there are algorithms solving it in a linear time<sup>[2](http://www.genome.org/cgi/doi/10.1101/gr.126953.111)</sup>.
 
-The layout is the step ...
+TODO The layout is the step is completed ...
 
 The aim of consensus step to create a consensus nucleotide sequence,
 otherwise the final assembly would have approximately error rate of raw reads. One of the assemblers we will use (Miniasm) skips this step to speed up the process.
+
+# Next
+
+Go to [[ Table of content | Home#table-of-content ]]
+
+Go to tutorial [[ assembly using Miniasm | Assembly miniasm ]]
+
+Go to tutorial [[ assembly using Canu | Assembly canu ]]
+
+Finish this section, go to [[ Checkpoint | Checkpoint:-genome-assemnly ]]
