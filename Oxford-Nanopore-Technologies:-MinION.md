@@ -18,12 +18,12 @@ After DNA fragmentation, the MinION library is prepared by ligating adapters to 
 
 # Next
 
-Learn about [[ Pacific Biosciences: RSII | Pacific Biosciences: RSII]].
-
 Find out what [[ Biological material | Biological material ]] we will be working with.
 
 Go to page with tips, how to do a proper [[ File organization | File organization ]].
 
 If you know everything above, jump to [[ Checkpoint | Checkpoint:-sequencers ]].
+
+Go back to page about [[ Pacific Biosciences: RSII | Pacific Biosciences: RSII]].
 
 Go back to [[ Table of content | Home#table-of-content ]].
