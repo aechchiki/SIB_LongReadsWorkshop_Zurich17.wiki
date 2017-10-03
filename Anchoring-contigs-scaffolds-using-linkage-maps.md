@@ -25,6 +25,8 @@ The (almost 10,000) sequences in these linkage maps were aligned to the scaffold
 
 <b>1.</b> Make a directory called ALLMAPS, and move into it
 ```
+sudo apt-get install texlive-latex-base texlive-fonts-recommended
+
 mkdir ALLMAPS
 cd ALLMAPS
 ```
