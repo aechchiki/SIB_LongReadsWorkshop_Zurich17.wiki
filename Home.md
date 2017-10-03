@@ -46,7 +46,7 @@ Go to [[ Practical Information | Practical Information ]]
   * TODO : Comparison to the reference transcriptome
   * TODO : Checkpoint
 * [[ Post-assembly steps | Post-assembly-steps ]]
-  * [[ TUTORIAL: Anchoring contigs/scaffolds using linkage maps | Anchoring-contigs/scaffolds-using-linkage-maps ]]
+  * [[ TUTORIAL: Anchoring contigs\/scaffolds using linkage maps | Anchoring-contigs/scaffolds-using-linkage-maps ]]
   * TODO : [[ Checkpoint | Checkpoint: Post-assembly-steps ]]
  * TODO : Overview
  * [[Acknowledgements| Acknowledgements]]
