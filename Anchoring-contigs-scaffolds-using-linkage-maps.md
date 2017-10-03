@@ -54,12 +54,22 @@ This will produce the file "JM-2.bed" containing the merged alignment informatio
 ```
 python -m jcvi.assembly.allmaps path JM-2.bed scaffolds.fasta
 ```
-
 This should give you four extra files:
-*JM-2.fasta - the ordered chromosome sequences
-*JM-2.agp - a genome structure format containing the order and orientations.
-*JM-2.chain - useful for more downstream analyses.
-*chr23.pdf - a pdf output for the analyses.
+* JM-2.fasta - the ordered chromosome sequences
+* JM-2.agp - a genome structure format containing the order and orientations.
+* JM-2.chain - useful for more downstream analyses.
+* chr23.pdf - a pdf output for the analyses.
+
+All that remains for us to do is pull down the pdf and open it. You will see that there are multiple ordered and oriented scaffolds on this linkage group, and importantly there are several regions where there is a disagreement between the linkage maps. This shows the utility of multiple maps, even if they are maps with made with the same data, programs may differ in their ability to circumvent some types of error. In the Tang et al. (2015) the show much better success when they use two programs to make maps, rather than just one. 
+
+Although we won't go into this here, ALLMAPS also contains modules which can estimate the length of the gaps of between sequence scaffolds, and also importantly, to potentially split chimeric contigs that result from errors in the sequence assembly - particularly in highly repetitive genomes. For more details on this and ALLMAPS in general check out the (ALLMAPS github page)[https://github.com/tanghaibao/jcvi/wiki/ALLMAPS].
+
+Finally, there is another program that has recently been published doing a very similar thing, called [Chromonomer](http://catchenlab.life.illinois.edu/chromonomer/), from Julian Catchen's lab. Notably, Chromonomer puts more emphasis on the correction of either the linkage map or the sequence assembly during the integration process, thus may give more reliable results, however the two are yet to be formally tested to my knowledge.
+
+
+
+
+
 
 
 
