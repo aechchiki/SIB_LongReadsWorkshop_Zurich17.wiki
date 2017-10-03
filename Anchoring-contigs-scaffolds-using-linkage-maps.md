@@ -52,7 +52,7 @@ This will produce the file "JM-2.bed" containing the merged alignment informatio
 
 <b>4.</b> Run the scaffold ordering algorithm:
 ```
-python -m jcvi.assembly.allmaps path JM-2.bed scaffolds.fasta > summary.txt
+python -m jcvi.assembly.allmaps path JM-2.bed scaffolds.fasta
 ```
 This should give you 5 extra files:
 * JM-2.fasta - the ordered chromosome sequences.
