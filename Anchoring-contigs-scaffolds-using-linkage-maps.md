@@ -6,7 +6,7 @@ In this tutorial we will run through a short example using the yellow catfish [T
 
 1. Make a directory called ALLMAPS, and move into it
 
-``mkdir ALLMAPS
+``mkdir ALLMAPS  
 cd ALLMAPS``
 
 2. Now we will download some data to work with
