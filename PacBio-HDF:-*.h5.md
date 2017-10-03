@@ -1,8 +1,8 @@
 # How raw data is generated
 
-In [[PacBio sequencing | Pacific Biosciences: RSII]], the basecalling is done according to the corresponding base-level incorporation *events*, calculated based on the type of fluorescent dye (unique per nucleotide), over time. 
+In [[PacBio sequencing | Pacific Biosciences: RSII]], the basecalling is done according to the corresponding base-level incorporation *events*, calculated based on the type of fluorescent dye (unique per nucleotide), over time.
 
-Optical raw data per SMRTcell is stored in a `*.bas.h5` (a type of HDF) and three associated `*.bax.h5` (each one containing a consecutive part of the nucleotide incorporation movie). 
+Optical raw data per SMRTcell is stored in a `*.bas.h5` (a type of HDF) and three associated `*.bax.h5` (each one containing a consecutive part of the nucleotide incorporation movie).
 
 
 # Content of *bax.h5 and *bas.h5 files
@@ -13,7 +13,7 @@ This reads format is no longer used to store the basecalling information in newe
 
 # OPTIONAL
 
-We will practice extraction on RNA sequencing data. This step is **NOT** compulsory, and will take some time for the download on your machine, but you are welcome to try it. Don't worry, it won't affect the final outcome of this TP, as we already pre-processed data and will provide a link to the `*.fastq` for assemblies computation. 
+We will practice extraction on RNA sequencing data. This step is **NOT** compulsory, and will take some time for the download on your machine, but you are welcome to try it. Don't worry, it won't affect the final outcome of this TP, as we already pre-processed data and will provide a link to the `*.fastq` for assemblies computation.
 
 ## Download the data
 
@@ -36,6 +36,8 @@ gzip -9 <prefix>.fastq
 
 # Next
 
-Go to: Checkpoint
+Go to: [Table of content](Home#Table-of-content)
 
-Go to: [[Home | Home]]
+Go to: [Extraction of MinION reads](MinION-HDF:-*.fast5)
+
+Go to: [Checkpoint](Checkpoint:-reads-extraction)
