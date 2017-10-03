@@ -19,21 +19,23 @@ In this tutorial we will run through a short example using the yellow catfish [T
   * 1 Female map made with R/QTL (BCFemale) - 2507 unique markers
   * 1 Female map made with JOINMAP (JMFemale) - 2495 unique markers
 
-The (almost 10,000) sequences in these linkage maps were aligned to the scaffolds from the sequence assembly (using BWA) in a step prior to this tutorial. From here on we are going to integrate the linkage maps and the genome assembly using ALLMAPS. In the interests of time, we will do this only for a subset of the data, using only maps "JMMale" and "JMFemale" and just for chromosome 23 (of 26). If you would like to run a larger example in your own time, you can find the whole dataset [here](https://ndownloader.figshare.com/files/2099167).
+The (almost 10,000) sequences in these linkage maps were aligned to the scaffolds from the sequence assembly (using BWA) in a step prior to this tutorial. In this tutorial, we will just focus on the interesting bit, integrating the linkage maps and the genome assembly using ALLMAPS. In the interests of time, we will do this only for a subset of the data, using only maps "JMMale" and "JMFemale" and just for chromosome 23 (of 26). If you would like to run a larger example in your own time, you can find the whole dataset [here](https://ndownloader.figshare.com/files/2099167).
 
 ## Hands On
 
 <b>1.</b> Make a directory called ALLMAPS, and move into it
-
-``mkdir ALLMAPS``  
-``cd ALLMAPS``
+```
+mkdir ALLMAPS
+cd ALLMAPS
+```
 
 <b>2.</b> Now we will download some data to work with
-
-``wget https://www.dropbox.com/s/b497bi2b594m6fp/ALLMAPS-testdata.zip``  
-``unzip ALLMAPS-testdata.zip``  
-``cd ALLMAPS-testdata``  
-``ls``
+```
+wget https://www.dropbox.com/s/b497bi2b594m6fp/ALLMAPS-testdata.zip
+unzip ALLMAPS-testdata.zip
+cd ALLMAPS-testdata
+ls
+```
 
 In this folder we have several important files (you can take a look inside using ``less`` if you want):
 * scaffolds.fasta - The file containing the sequence assembly scaffolds
@@ -43,20 +45,31 @@ In this folder we have several important files (you can take a look inside using
 * weights.txt - the "weights" of the maps, i.e. which map to use to infer the correct number of linkage groups in the maps.
 
 <b>3.</b> Merge the two linkage maps together:
-
-``python -m jcvi.assembly.allmaps merge JMMale.csv JMFemale.csv -o JM-2.bed``
-
+```
+python -m jcvi.assembly.allmaps merge JMMale.csv JMFemale.csv -o JM-2.bed``
+```
 This will produce the file "JM-2.bed" containing the merged alignment information for the linkage map markers and the "weights.txt" file which tells the program (in the next step) how to partition the genome into the correct number of chromosomes. If the number of linkage groups between maps differs we would have to reorder this so that the one with the correct number of linkage groups lies at the top. But we don't need to do anything for this example as both maps contain only 1 linkage group.
 
 <b>4.</b> Run the scaffold ordering algorithm:
-
-``python -m jcvi.assembly.allmaps path JM-2.bed scaffolds.fasta``
-
+```
+python -m jcvi.assembly.allmaps path JM-2.bed scaffolds.fasta
+```
 This should give you four extra files:
-*JM-2.fasta - the ordered chromosome sequences
-*JM-2.agp - a genome structure format containing the order and orientations.
-*JM-2.chain - useful for more downstream analyses.
-*chr23.pdf - a pdf output for the analyses.
+* JM-2.fasta - the ordered chromosome sequences
+* JM-2.agp - a genome structure format containing the order and orientations.
+* JM-2.chain - useful for more downstream analyses.
+* chr23.pdf - a pdf output for the analyses.
+
+All that remains for us to do is pull down the pdf and open it. You will see that there are multiple ordered and oriented scaffolds on this linkage group, and importantly there are several regions where there is a disagreement between the linkage maps. This shows the utility of multiple maps, even if they are maps with made with the same data, programs may differ in their ability to circumvent some types of error. In the Tang et al. (2015) the show much better success when they use two programs to make maps, rather than just one. 
+
+Although we won't go into this here, ALLMAPS also contains modules which can estimate the length of the gaps of between sequence scaffolds, and also importantly, to potentially split chimeric contigs that result from errors in the sequence assembly - particularly in highly repetitive genomes. For more details on this and ALLMAPS in general check out the [ALLMAPS github page](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS).
+
+Finally, there is another program that has recently been published doing a very similar thing, called [Chromonomer](http://catchenlab.life.illinois.edu/chromonomer/), from Julian Catchen's lab. Notably, Chromonomer puts more emphasis on the correction of either the linkage map or the sequence assembly during the integration process, thus may give more reliable results, however the two are yet to be formally tested to my knowledge.
+
+
+
+
+
 
 
 
