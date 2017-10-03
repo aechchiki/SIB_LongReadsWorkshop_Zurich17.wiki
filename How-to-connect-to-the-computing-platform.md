@@ -6,12 +6,7 @@ Each one of you will have access to your own container running on Amazon, so don
 
 # How to connect to the server
 
-You can connect to the cloud following these steps:
-1. type into your favorite browser: `localhost:IP-TODO`
-2. use these credentials:
-  * username: `training`
-  * password: `training`
-
+Every participant has a running docker image on Amazon, find yourself in a [list of participants](http://training.bioinformatics.unibe.ch/student_list/student_list_LR2017.html). Click on links corresponding to your name : `ssh terminal` for terminal window and `apache` for a file browser.
 
 # Next
 
