@@ -19,21 +19,23 @@ In this tutorial we will run through a short example using the yellow catfish [T
   * 1 Female map made with R/QTL (BCFemale) - 2507 unique markers
   * 1 Female map made with JOINMAP (JMFemale) - 2495 unique markers
 
-The (almost 10,000) sequences in these linkage maps were aligned to the scaffolds from the sequence assembly (using BWA) in a step prior to this tutorial. From here on we are going to integrate the linkage maps and the genome assembly using ALLMAPS. In the interests of time, we will do this only for a subset of the data, using only maps "JMMale" and "JMFemale" and just for chromosome 23 (of 26). If you would like to run a larger example in your own time, you can find the whole dataset [here](https://ndownloader.figshare.com/files/2099167).
+The (almost 10,000) sequences in these linkage maps were aligned to the scaffolds from the sequence assembly (using BWA) in a step prior to this tutorial. In this tutorial, we will just focus on the interesting bit, integrating the linkage maps and the genome assembly using ALLMAPS. In the interests of time, we will do this only for a subset of the data, using only maps "JMMale" and "JMFemale" and just for chromosome 23 (of 26). If you would like to run a larger example in your own time, you can find the whole dataset [here](https://ndownloader.figshare.com/files/2099167).
 
 ## Hands On
 
 <b>1.</b> Make a directory called ALLMAPS, and move into it
-
-``mkdir ALLMAPS``  
-``cd ALLMAPS``
+```
+mkdir ALLMAPS
+cd ALLMAPS
+```
 
 <b>2.</b> Now we will download some data to work with
-
-``wget https://www.dropbox.com/s/b497bi2b594m6fp/ALLMAPS-testdata.zip``  
-``unzip ALLMAPS-testdata.zip``  
-``cd ALLMAPS-testdata``  
-``ls``
+```
+wget https://www.dropbox.com/s/b497bi2b594m6fp/ALLMAPS-testdata.zip
+unzip ALLMAPS-testdata.zip
+cd ALLMAPS-testdata
+ls
+```
 
 In this folder we have several important files (you can take a look inside using ``less`` if you want):
 * scaffolds.fasta - The file containing the sequence assembly scaffolds
@@ -43,14 +45,15 @@ In this folder we have several important files (you can take a look inside using
 * weights.txt - the "weights" of the maps, i.e. which map to use to infer the correct number of linkage groups in the maps.
 
 <b>3.</b> Merge the two linkage maps together:
-
-``python -m jcvi.assembly.allmaps merge JMMale.csv JMFemale.csv -o JM-2.bed``
-
+```
+python -m jcvi.assembly.allmaps merge JMMale.csv JMFemale.csv -o JM-2.bed``
+```
 This will produce the file "JM-2.bed" containing the merged alignment information for the linkage map markers and the "weights.txt" file which tells the program (in the next step) how to partition the genome into the correct number of chromosomes. If the number of linkage groups between maps differs we would have to reorder this so that the one with the correct number of linkage groups lies at the top. But we don't need to do anything for this example as both maps contain only 1 linkage group.
 
 <b>4.</b> Run the scaffold ordering algorithm:
-
-``python -m jcvi.assembly.allmaps path JM-2.bed scaffolds.fasta``
+```
+python -m jcvi.assembly.allmaps path JM-2.bed scaffolds.fasta
+```
 
 This should give you four extra files:
 *JM-2.fasta - the ordered chromosome sequences
