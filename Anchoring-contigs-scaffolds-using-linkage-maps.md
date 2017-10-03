@@ -46,7 +46,7 @@ In this folder we have several important files (you can take a look inside using
 
 <b>3.</b> Merge the two linkage maps together:
 ```
-python -m jcvi.assembly.allmaps merge JMMale.csv JMFemale.csv -o JM-2.bed``
+python -m jcvi.assembly.allmaps merge JMMale.csv JMFemale.csv -o JM-2.bed
 ```
 This will produce the file "JM-2.bed" containing the merged alignment information for the linkage map markers and the "weights.txt" file which tells the program (in the next step) how to partition the genome into the correct number of chromosomes. If the number of linkage groups between maps differs we would have to reorder this so that the one with the correct number of linkage groups lies at the top. But we don't need to do anything for this example as both maps contain only 1 linkage group.
 
