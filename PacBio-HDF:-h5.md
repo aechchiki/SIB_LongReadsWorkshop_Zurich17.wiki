@@ -5,7 +5,7 @@ In [[PacBio sequencing | Pacific Biosciences: RSII]], the basecalling is done ac
 Optical raw data per SMRTcell is stored in a `*.bas.h5` (a type of HDF) and three associated `*.bax.h5` (each one containing a consecutive part of the nucleotide incorporation movie).
 
 
-# Content of *bax.h5 and *bas.h5 files
+# Content of bax.h5 and bas.h5 files
 
 In the `*.bax.h5`, you can find the basecalling information, alongside with metadata about the sequencing run and instrument settings. The `*.bas.h5` file is basically there to link the `*.bax.h5` files and contains run metadata. You can find extensive documentation about `*bas.h5` archive layout [here](http://files.pacb.com/software/instrument/2.0.0/bas.h5%20Reference%20Guide.pdf).
 
@@ -25,7 +25,7 @@ wget https://drive.switch.ch/index.php/s/CHAlwWD23vcjI6T/download -O s1_p0.3.bax
 wget https://drive.switch.ch/index.php/s/jogtBHHmlJJMiYa/download -O s1_p0.bas.h5.gz
 ```
 
-## Pbh5tools: extract *.fastq from *.bas.h5
+## Pbh5tools: extract fastq from bas.h5
 
 You can extract this dataset using [pbh5tools](https://github.com/PacificBiosciences/pbh5tools), a set of python scripts to extract fasta/q from `*.h5` reads. The usage is detailed in the [documentation](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst). You will need [`bash5tools.py`](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst#tool-bash5toolspy) script to extract the reads in `*.fastq` format.
 
@@ -38,6 +38,6 @@ gzip -9 <prefix>.fastq
 
 Go to: [Table of content](Home#Table-of-content)
 
-Go to: [Extraction of MinION reads](MinION-HDF:-*.fast5)
+Go to: [Extraction of MinION reads](MinION-HDF:.fast5)
 
 Go to: [Checkpoint](Checkpoint:-reads-extraction)

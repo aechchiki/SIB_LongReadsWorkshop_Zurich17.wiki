@@ -1,27 +1,33 @@
 Welcome to the wiki of the **SIB training: Bioinformatics of Long Reads Sequencing 2017** !
 
+### Long Reads Workshop
+
+this material should provide a first steps how to operate with long reads using command line tools. The goal is to provide a starting point for researchers that are familiar with next generation data and unix operations but new to long read sequencing.
+
 We wish you a happy hands-on session!
+
+Go to: [[ Start tutorial | Introduction ]]
 
 ### Table of content
 
-* [[Contributors|Contributors]]
-* [[Practical Information | Practical Information]]
-* [[Aim | Aim]]
-* Introduction
-  * [[Biological material | Biological material]]
+* [[ Contributors | Contributors ]]
+* [[ Practical Information | Practical Information ]]
+* [[ Aim | Aim ]]
+* [[ Introduction | Introduction ]]
+  * [[Biological material | Biological material ]]
   * Pacific Biosciences: RSII
   * Oxford Nanopore Technologies: MinION
   * Checkpoint
-* [[How to connect to the computing platform | How to connect to the computing platform]]
-* [[Unix: useful tips | Unix: useful tips]]
+* [[ How to connect to the computing platform | How to connect to the computing platform ]]
+* [[ Unix: useful tips | Unix: useful tips ]]
 * Hands on!
-  * [[File organization | File organization]]
+  * [[ File organization | File organization ]]
   * Get the data
   * Read extraction
-    * [[Introduction: generic HDF format | Generic HDF Format]]
-    * [[MinION HDF: *.fast5 | MinION HDF: *.fast5]]
-    * [[PacBio HDF: *.h5 | PacBio HDF: *.h5]]
-    * [[Checkpoint | Checkpoint: reads extraction]]
+    * [[ Introduction: generic HDF format | Generic HDF Format ]]
+    * [[ TUTORIAL: MinION HDF: fast5 | MinION HDF: fast5 ]]
+    * [[ TUTORIAL: PacBio HDF: h5 | PacBio HDF: h5 ]]
+    * [[ Checkpoint | Checkpoint: reads extraction ]]
   * [[ Genome assembly | Genome assembly ]]
     * [[ Choice of assembler | Choice of assembler ]]
     * [[ TUTORIAL: assembly using Miniasm | Assembly miniasm ]]
