@@ -1,5 +1,3 @@
-# How to organize your work
-
 Organization is important to avoid getting lost in your data.
 
 For our tutorial, we suggest you to use a nested organization per sequencing technology, for example like follows:
@@ -14,9 +12,9 @@ For our tutorial, we suggest you to use a nested organization per sequencing tec
  /scripts
 ```
 
-You can create these directories using the commands you learned in the [[previous wiki section|Unix: useful tips]] (mkdir).
+If you need to refresh your unix knowledge you can take a look on [[Unix: useful tips|Unix: useful tips]].
 
-The ideal use of this nested organization would be to move to the corresponding sub-folder when you're dealing with that particular kind of data. For example, if you are working on genome assembly from PacBio reads, you will move to the corresponding sub-folder before executing any commands about this topic:
+The ideal use of this nested organization would be to navigate to the corresponding sub-folder when you're dealing with that particular kind of data. For example, if you are working on genome assembly from PacBio reads, you will change directory to the corresponding sub-folder before executing any commands about this topic:
 
 ```
 cd ~/pacbio/dna
@@ -24,44 +22,17 @@ cd ~/pacbio/dna
 cd ~
 ```
 
-# Custom Bash variables
+# Write commands into scripts
 
-[Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) is the Unix shell we will be using in this tutorial. It is a user interface for access to the operating system's services. You can do many cool stuff with it, for example creating custom [variables](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-5.html).
+You should keep a close track on what exactly you are doing.
+We recommend to save all the executed commands into text files - scripts.
+The command line language we will use in this tutorial is bash.
 
-Once you have chosen your preferred folder names for nested organization, we suggest you to assign to these folders a unique bash variable name **exactly** as follows, in order to better follow the tutorial:
-
-```
-~/minion/dna -> $minion_dna
-        /rna -> $minion_rna
- /pacbio/dna -> $pacbio_dna
-        /rna -> $pacbio_rna
- /reference/dna -> $reference_dna
-           /rna -> $reference_rna
- /scripts -> $scripts
-```
-
-Bash variable assignment is very easy. You don't even need to declare variable, just assigning a value to its reference will create it. For example:
+To create your source script on server, simply use your favorite text editor - as suggestion, use vim:
 
 ```
-minion_dna=/home/<username>/minion/dna    # create the variable
-echo $minion_dna                          # invoke the variable
-```
-
-You can use such variable as long as your terminal session is up:
-
-```
-cd $minion_dna                            # check if it worked with pwd
-```
-
-# Create a Bash source script
-
-If you want to save your variable names to preserve them after the session is turned off, you need to create a source script and save it. In your case, this will correspond to a script where to store your variable names to call them again on the next session, e.g. tomorrow.
-
-To create your source script, simply use your favorite text editor - as suggestion, use vim:
-
-```
-cd $scripts
-vim variables_source.sh
+cd ~/scripts
+vim <script_name>.sh
 ```
 
 Some notes about [vim](https://en.wikipedia.org/wiki/Vim_(text_editor)). This text editor comes in two modes: *command* and *insert* mode. You can distinguish these modes by the footer at the very bottom of your file - it will display `-- INSERT --` if you are in *insert* mode. All you need to keep in mind for this tutorial is the following:
@@ -76,20 +47,22 @@ Be sure that your script has extension `.sh` (for shell script). Be sure that yo
 
 ```
 #!/usr/bin/env bash
-minion_dna=/home/<username>/minion/dna
-<add your other variables>
+
+<commands>
 ```
 
 Save the script in your `$scripts` directory, then make it executable:
 
 ```
-chmod +x variables_source.sh
+chmod +x <script_name>.sh
 ```
 
-Et voilà! You prepared your file, to be sourced when needed, with:
+Et voilà! You prepared a script that can be executed
 
 ```
-source variables_source.sh
+cd ~/pacbio/dna
+~/scripts/<script_name>.sh
+cd ~
 ```
 
 # Next
