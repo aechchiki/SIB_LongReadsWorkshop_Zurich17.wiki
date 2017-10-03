@@ -19,13 +19,13 @@ Go to [[ Practical Information | Practical Information ]]
   * [[ How to connect to the computing platform | How to connect to the computing platform ]]
   * [[ Unix: useful tips | Unix: useful tips ]]
 * TODO : [[ Introduction | Introduction ]]
-  * [[Biological material | Biological material ]]
-  * Pacific Biosciences: RSII
-  * Oxford Nanopore Technologies: MinION
-  * Checkpoint
-* [[ Experimental design | Experimental design ]]
+  * [[ Biological material | Biological material ]]
+  * [[ Pacific Biosciences: RSII | Pacific Biosciences: RSII]]
+  * [[ Oxford Nanopore Technologies: MinION | Oxford Nanopore Technologies: MinION ]]
   * [[ File organization | File organization ]]
   * TODO : [[ Get the data | Get the data ]]
+  * [[ Checkpoint | Checkpoint:-sequencers ]]
+* [[ Experimental design | Experimental design ]]
 * [[ Read extraction | Read extraction ]]
   * [[ TUTORIAL: Extraction of MinION reads | MinION HDF: fast5 ]]
   * [[ TUTORIAL: Extraction of PacBio reads | PacBio HDF: h5 ]]

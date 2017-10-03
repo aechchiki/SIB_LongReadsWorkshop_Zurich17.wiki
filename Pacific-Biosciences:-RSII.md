@@ -6,17 +6,17 @@ The RSII is a sequencing instrument providing long reads, and commercialized by 
 
 # The sequencing technology
 
-Here you can find a [video](https://youtu.be/v8p4ph2MAvI) briefly explaining the technology. 
+Here you can find a [video](https://youtu.be/v8p4ph2MAvI) briefly explaining the technology.
 
-Sequencing calls on the PacBio RSII platform are based on the optical detection of the incorporation of phospholinked nucleotide, in form of a movie. 
+Sequencing calls on the PacBio RSII platform are based on the optical detection of the incorporation of phospholinked nucleotide, in form of a movie.
 
-This is the principle behind the SMRT (Single Molecule Real Time) sequencing, and happens in tiny ZMWs microwells (Zero Mode Waveguides) directly on the sequencing flowcell (SMRTcell): 
+This is the principle behind the SMRT (Single Molecule Real Time) sequencing, and happens in tiny ZMWs microwells (Zero Mode Waveguides) directly on the sequencing flowcell (SMRTcell):
 
 ![SMRTcell](http://getfilings.com/sec-filings/100920/PACIFIC-BIOSCIENCES-OF-CALIFORNIA-INC_S-1.A/g93531ifc.jpg)
 
-At the bottom of each ZMWs, a natural polymerase incorporates complementary bases to a DNA/cDNA fragment: 
+At the bottom of each ZMWs, a natural polymerase incorporates complementary bases to a DNA/cDNA fragment:
 
-![SMRT-sequencing](https://images.nature.com/full/nature-assets/nbt/journal/v27/n2/images/nbt0209-150-F1.gif) 
+![SMRT-sequencing](https://images.nature.com/full/nature-assets/nbt/journal/v27/n2/images/nbt0209-150-F1.gif)
 
 The polymerase continuously 'reads' the fragment to be sequenced, which has to be prepared with hairpin adapters (SMRTbell), where the polymerase can bind to start reading the template. SMRTbells are ligated on both sides of each double-stranded DNA fragment, forming a circular sequence:
 
