@@ -1,3 +1,10 @@
+## Before we start . . . 
+
+We need to install a few package dependencies. This might take 5-10 minutes so we can start it during the intro. Run the below command
+```
+sudo apt-get install less texlive-full
+```
+
 ## Intro
 Next generation sequencing and methods like RADseq or simply whole genome resequencing have made it readily possible to produce high density linkage maps for non-model organisms. Indeed many have been created, and it is often the case that a linkage map exists prior to the production of a reference genome. Although they are often produced with other aims in mind, they have great utility for genome assembly. Knowing the order of interspersed markers throughout the genome allows us to order and orient the contigs or scaffolds of a genome assembly to produce chromosome scale super-scaffolds. 
 
@@ -23,10 +30,8 @@ The (almost 10,000) sequences in these linkage maps were aligned to the scaffold
 
 ## Hands On
 
-<b>1.</b> First install a few small package dependency. Then make a directory called ALLMAPS, and move into it
+<b>1.</b> Make the working directory and move into it.
 ```
-sudo apt-get install less texlive-latex-base texlive-fonts-recommended
-
 mkdir ALLMAPS
 cd ALLMAPS
 ```
