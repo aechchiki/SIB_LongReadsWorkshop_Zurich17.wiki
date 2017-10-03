@@ -4,7 +4,7 @@ If you wish to go in whole tutorial, go always to first suggestion in the "Next"
 
 The workshop is divided in sections listed in [[ Table of content | Home#table-of-content ]]. Each section has it's introductory page, tutorial and explanation pages and finally checkpoint, a page with questions you should be able to answer before you will jump into next section.
 
-Structure of table of content :
+Structure of the Table of content :
 
 * page introducing section
   * name of page with explanation
