@@ -67,6 +67,6 @@ cd ~
 
 # Next
 
-Go to [[ Table of content | Home#table-of-content ]].
-
 Test your knowledge in the [[ Checkpoint | Checkpoint:-sequencers ]].
+
+Go back to [[ Table of content | Home#table-of-content ]].
