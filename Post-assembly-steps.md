@@ -15,4 +15,4 @@ Another approach, Optical mapping, is essentially a reboot of a classical molecu
 Finally, another classical approach which can be used for long range scaffolding is linkage mapping. Due to the invention of methods like RADseq, it is now reasonably trivial to produce linkage maps containing many thousands of markers (given that the biology of your organism allows it). These markers can be aligned to an existing sequence assembly, and used to order and orient the fragments. Recently, some nice pieces of software have been published to do exactly this, and so, to show the power of such an approach, we will run through an example together. 
 
 # Next
-Go to [TUTORIAL: Anchoring contigs/scaffolds using linkage maps](https://github.com/aechchiki/SIB_LongReadsWorkshop_Zurich17/wiki/Anchoring-contigs-scaffolds-using-linkage-maps) for the tutorial on anchoring scaffolds using a linkage map.
+Go to [TUTORIAL: Anchoring contigs/scaffolds using linkage maps](https://github.com/aechchiki/SIB_LongReadsWorkshop_Zurich17/wiki/Anchoring-contigs-scaffolds-using-linkage-maps).
