@@ -4,7 +4,7 @@ In this tutorial we will run through a short example using the yellow catfish [T
 
 # Hands On
 
-1. Make a directory called ALLMAPS, and move into it
+<b>1.</b> Make a directory called ALLMAPS, and move into it
 
 ``mkdir ALLMAPS``  
 ``cd ALLMAPS``
