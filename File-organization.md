@@ -26,9 +26,9 @@ cd ~
 
 # Custom Bash variables
 
-[Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) is the Unix shell we will be using in this tutorial. It is a user interface for access to the operating system's services. You can do many cool stuff with it, for example creating custom [variables](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-5.html). 
+[Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) is the Unix shell we will be using in this tutorial. It is a user interface for access to the operating system's services. You can do many cool stuff with it, for example creating custom [variables](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-5.html).
 
-Once you have chosen your preferred folder names for nested organization, we suggest you to assign to these folders a unique bash variable name **exactly** as follows, in order to better follow the tutorial: 
+Once you have chosen your preferred folder names for nested organization, we suggest you to assign to these folders a unique bash variable name **exactly** as follows, in order to better follow the tutorial:
 
 ```
 ~/minion/dna -> $minion_dna
@@ -55,7 +55,7 @@ cd $minion_dna                            # check if it worked with pwd
 
 # Create a Bash source script
 
-If you want to save your variable names to preserve them after the session is turned off, you need to create a source script and save it. In your case, this will correspond to a script where to store your variable names to call them again on the next session, e.g. tomorrow. 
+If you want to save your variable names to preserve them after the session is turned off, you need to create a source script and save it. In your case, this will correspond to a script where to store your variable names to call them again on the next session, e.g. tomorrow.
 
 To create your source script, simply use your favorite text editor - as suggestion, use vim:
 
@@ -91,3 +91,9 @@ Et voilà! You prepared your file, to be sourced when needed, with:
 ```
 source variables_source.sh
 ```
+
+# Next
+
+Go to [[ Table of content | Home#table-of-content ]].
+
+Test your knowledge in the [[ Checkpoint | Checkpoint:-sequencers ]].

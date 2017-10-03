@@ -1,4 +1,4 @@
-# The instrument 
+# The instrument
 
 The RSII is a sequencing instrument providing long reads, and commercialized by PacBio:  
 
@@ -27,3 +27,16 @@ The fragments to be sequenced can differ in length. This implies that, for a giv
 The complete sequence is called a _polymerase read_. After the adapter sequences are removed, the sequence is split into _subreads_. The consensus of subreads is called a _circular consensus read_ (CCS) or _read of insert_ (ROI).
 
 ![PB-reads](http://files.pacb.com/software/smrtanalysis/2.2.0/doc/smrtportal/help/!SSL!/Webhelp/3Part_Reads_Def.png)
+
+
+# Next
+
+Go to [[ Table of content | Home#table-of-content ]]
+
+Learn about [[ Oxford Nanopore Technologies: MinION | Oxford Nanopore Technologies: MinION ]]
+
+Find out what [[ Biological material | Biological material ]] we will be working with.
+
+Go to page with tips, how to do a proper [[ File organization | File organization ]]
+
+If you know everything above, jump to [[ Checkpoint | Checkpoint:-sequencers ]]
