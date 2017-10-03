@@ -4,12 +4,11 @@ In this tutorial we will run through a short example using the yellow catfish [T
 #### Sequence assembly Stats:
 
 * Technology used = Illumina HiSeq 2000
-    * 9224 scaffolds (N50 = 1Mb), 718Mb in length
-    * We focus here on 161 scaffolds which are longer than 1Mb
+* 9224 scaffolds (N50 = 1Mb), 718Mb in length
+* We focus here on 161 scaffolds which are longer than 1Mb
 #### Linkage maps:
 
-    *Backcross model
-    *4 maps were made:
+*4 maps were made using a backcross model:
         *1 Male map made with R/QTL (BCMale) - 2442 unique markers
         *1 Male map made with JOINMAP (JMMale) - 2434 unique markers
         *1 Female map made with R/QTL (BCFemale) - 2507 unique markers
