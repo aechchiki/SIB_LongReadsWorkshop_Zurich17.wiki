@@ -9,10 +9,10 @@ In this tutorial we will run through a short example using the yellow catfish [T
 #### Linkage maps:
 
 *4 maps were made using a backcross model:
-        *1 Male map made with R/QTL (BCMale) - 2442 unique markers
-        *1 Male map made with JOINMAP (JMMale) - 2434 unique markers
-        *1 Female map made with R/QTL (BCFemale) - 2507 unique markers
-        *1 Female map made with JOINMAP (JMFemale) - 2495 unique markers
+ *1 Male map made with R/QTL (BCMale) - 2442 unique markers
+ *1 Male map made with JOINMAP (JMMale) - 2434 unique markers
+ *1 Female map made with R/QTL (BCFemale) - 2507 unique markers
+ *1 Female map made with JOINMAP (JMFemale) - 2495 unique markers
 
 
 
