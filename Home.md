@@ -4,8 +4,6 @@ Welcome to the wiki of the **SIB training: Bioinformatics of Long Reads Sequenci
 
 This material should provide a first-steps support on how to operate with long reads using command line tools. The goal is to provide a starting point for researchers that are familiar with next generation data and Unix operations but new to long read sequencing.
 
-We wish you a happy hands-on session!
-
 Go to [[ Practical Information | Practical Information ]]
 
 [[ Skip practical information and Start tutorial | Introduction ]]
