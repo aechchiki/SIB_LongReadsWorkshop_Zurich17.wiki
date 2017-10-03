@@ -1,3 +1,4 @@
+## Intro
 Next generation sequencing and methods like RADseq or simply whole genome resequencing have made it readily possible to produce high density linkage maps for non-model organisms. Indeed many have been created, and it is often the case that a linkage map exists prior to the production of a reference genome. Although they are often produced with other aims in mind, they have great utility for genome assembly. Knowing the order of interspersed markers throughout the genome allows us to order and orient the contigs or scaffolds of a genome assembly to produce chromosome scale super-scaffolds. 
 
 ## Tutorial details
@@ -20,7 +21,7 @@ In this tutorial we will run through a short example using the yellow catfish [T
 
 The (almost 10,000) sequences in these linkage maps were aligned to the scaffolds from the sequence assembly (using BWA) in a step prior to this tutorial. From here on we are going to integrate the linkage maps and the genome assembly using ALLMAPS. In the interests of time, we will do this only for a subset of the data, using only maps "JMMale" and "JMFemale" and just for chromosome 23 (of 26). If you would like to run a larger example in your own time, you can find the whole dataset [here](https://ndownloader.figshare.com/files/2099167).
 
-# Hands On
+## Hands On
 
 <b>1.</b> Make a directory called ALLMAPS, and move into it
 
@@ -34,15 +35,28 @@ The (almost 10,000) sequences in these linkage maps were aligned to the scaffold
 ``cd ALLMAPS-testdata``  
 ``ls``
 
-<b>3.</b> In this folder we have several files (you can take a look inside using ``less`` if you want):
+In this folder we have several important files (you can take a look inside using ``less`` if you want):
 * scaffolds.fasta - The file containing the sequence assembly scaffolds
 * JMMale.csv - the alignment locations of the markers in the male linkage map "JMMale"
 * JMFemale.csv - the alignment locations of the markers in the male linkage map "JMFemale"
 * JM-2.bed - the merged alignment locations file
-* weights.txt - the "weights" of the maps, i.e. which map to use for the correct number of linkage groups in the maps.
+* weights.txt - the "weights" of the maps, i.e. which map to use to infer the correct number of linkage groups in the maps.
+
+<b>3.</b> Merge the two linkage maps together:
+
+``python -m jcvi.assembly.allmaps merge JMMale.csv JMFemale.csv -o JM-2.bed``
+
+This will produce the file "JM-2.bed" containing the merged alignment information for the linkage map markers and the "weights.txt" file which tells the program (in the next step) how to partition the genome into the correct number of chromosomes. If the number of linkage groups between maps differs we would have to reorder this so that the one with the correct number of linkage groups lies at the top. But we don't need to do anything for this example as both maps contain only 1 linkage group.
+
+<b>4.</b> Run the scaffold ordering algorithm:
+
+``python -m jcvi.assembly.allmaps path JM-2.bed scaffolds.fasta``
+
+This should give you four extra files:
+*JM-2.fasta - the ordered chromosome sequences
+*JM-2.agp - a genome structure format containing the order and orientations.
+*JM-2.chain - useful for more downstream analyses.
+*chr23.pdf - a pdf output for the analyses.
 
 
 
-
-
-``code here``
