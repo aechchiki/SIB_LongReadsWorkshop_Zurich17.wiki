@@ -47,7 +47,7 @@ Go to [[ Practical Information | Practical Information ]]
   * TODO : Checkpoint
 * [[ Post-assembly steps | Post-assembly-steps ]]
   * [[ TUTORIAL: Anchoring contigs and scaffolds using linkage maps | Anchoring-contigs-and-scaffolds-using-linkage-maps ]]
-  * TODO : [[ Checkpoint | Checkpoint: Post-assembly-steps ]]
+  * [[ Checkpoint | Checkpoint: Post-assembly-steps ]]
  * TODO : Overview
  * [[Acknowledgements| Acknowledgements]]
 
