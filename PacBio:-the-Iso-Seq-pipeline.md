@@ -43,4 +43,6 @@ wget https://drive.switch.ch/index.php/s/fhH7oLIQ95EGuPt/download -O pacbioIS_su
 
 # Next
 
+Go to tutorial [[ Error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]]
+
 Go back to [[ Table of content | Home#table-of-content ]].
