@@ -12,3 +12,7 @@ sudo quast.py -o <name of output dir>
   <path to Canu assembly>
   <path to Miniasm assembly>
 ```
+
+# Next
+
+Go back to [[ Table of content | Home#table-of-content ]].

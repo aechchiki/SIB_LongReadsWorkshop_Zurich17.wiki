@@ -3,7 +3,6 @@ Welcome to the wiki of the **SIB training: Bioinformatics of Long Reads Sequenci
 # Long Reads Workshop
 
 This material should provide a first-steps support on how to operate with long reads using command line tools. The goal is to provide a starting point for researchers that are familiar with next generation data and Unix operations but new to long read sequencing.
-The learning objectives are detailed in page [[ Learning objectives | Learning objectives ]].
 
 We wish you a happy hands-on session!
 
@@ -15,10 +14,10 @@ Go to [[ Practical Information | Practical Information ]]
 
 * [[ Contributors | Contributors ]]
 * [[ Practical Information | Practical Information ]]
-  * [[ Learning objectives | Learning objectives ]]
   * [[ How to connect to the computing platform | How to connect to the computing platform ]]
   * [[ Unix: useful tips | Unix: useful tips ]]
-* TODO : [[ Introduction | Introduction ]]
+* [[ Introduction | Introduction ]]
+  * [[ Learning objectives | Learning objectives ]]
   * [[ Pacific Biosciences: RSII | Pacific Biosciences: RSII]]
   * [[ Oxford Nanopore Technologies: MinION | Oxford Nanopore Technologies: MinION ]]
   * [[ Biological material | Biological material ]]

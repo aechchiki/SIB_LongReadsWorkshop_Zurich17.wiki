@@ -21,8 +21,8 @@ You should be able to answer these questions if you successfully completed tutor
 
 # Next
 
-Go to [[ Table of content | Home#table-of-content ]]
-
 Go to next section [[Introduction | Transcriptome assembly: introduction]]
 
 Jump to next genomics section [[ Assessing quality of genome assembly | Assessing quality of genome assembly ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

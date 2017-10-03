@@ -12,8 +12,8 @@ Our aim is thus to **extract** the basecalled reads from HDF format to fastq for
 
 # Next
 
-Go to [[ Table of content | Home#table-of-content ]]
-
 Go to tutorial [[ Extraction of MinION reads | MinION-HDF:-fast5 ]]
 
 Go to tutorial [[ Extraction of PacBio reads | PacBio-HDF:-h5 ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

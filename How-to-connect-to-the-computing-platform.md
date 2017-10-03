@@ -6,14 +6,14 @@ Each one of you will have access to your own container running on Amazon, so don
 
 # How to connect to the server
 
-Every participant has a running docker image on Amazon, find yourself in a [list of participants](http://training.bioinformatics.unibe.ch/student_list/student_list_LR2017.html). 
+Every participant has a running docker image on Amazon, find yourself in a [list of participants](http://training.bioinformatics.unibe.ch/student_list/student_list_LR2017.html).
 
 Click on links corresponding to your name: `ssh terminal` for terminal window and `apache` for a file browser.
 
 # Next
 
-Go back to [[ Table of content | Home#table-of-content ]]
-
 Go to [[ Unix: useful tips | Unix: useful tips ]]
 
 Jump to [[ Start tutorial | Introduction ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

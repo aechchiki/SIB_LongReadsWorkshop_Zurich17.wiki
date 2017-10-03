@@ -27,6 +27,6 @@ You should be able to answer these questions if you successfully completed tutor
 
 # Next
 
-Go to [[ Table of content | Home#table-of-content ]]
-
 Go to next section [[ Genome assembly | Genome assembly ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

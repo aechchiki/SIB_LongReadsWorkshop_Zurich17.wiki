@@ -68,6 +68,6 @@ Don't hesitate to learn more about Unix commands using man pages!
 
 # Next
 
-Go back to [[ Table of content | Home#table-of-content ]]
-
 [[ Start tutorial | Introduction ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

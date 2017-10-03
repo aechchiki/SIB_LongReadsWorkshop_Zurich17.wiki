@@ -26,8 +26,8 @@ otherwise the final assembly would have approximately error rate of raw reads. O
 
 # Next
 
-Go to [[ Table of content | Home#table-of-content ]]
-
 Go to tutorial [[ assembly using Miniasm | Assembly miniasm ]]
 
 Go to tutorial [[ assembly using Canu | Assembly canu ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

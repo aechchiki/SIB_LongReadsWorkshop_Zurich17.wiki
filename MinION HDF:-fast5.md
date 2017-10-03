@@ -32,8 +32,8 @@ zcat <poretools_out>.fastq.gz | head
 
 # Next
 
-Go to [[ Table of content | Home#table-of-content ]]
-
 Go to next tutorial [[ Extraction of PacBio reads | PacBio-HDF:-h5 ]]
 
 Finish this section, go to [[ Checkpoint | Checkpoint:-reads-extraction ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

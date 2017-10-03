@@ -27,10 +27,10 @@ In this tutorial we do not cover Racon, however, this might be the solution for 
 
 # Next
 
-Go to [[ Table of content | Home#table-of-content ]]
-
 Go to tutorial [[ assembly using Miniasm | Assembly miniasm ]]
 
 Go to tutorial [[ assembly using Canu | Assembly canu ]]
 
 Finish this section, go to [[ Checkpoint | Checkpoint:-genome-assemnly ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

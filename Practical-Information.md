@@ -8,10 +8,10 @@
 
 # Next
 
-Go back to [[ Table of content | Home#table-of-content ]]
-
 Go to [[ How to connect to the computing platform | How to connect to the computing platform ]]
 
 Go to [[ Unix: useful tips | Unix: useful tips ]]
 
 Jump to [[ Start tutorial | Introduction ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

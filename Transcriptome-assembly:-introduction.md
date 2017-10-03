@@ -6,8 +6,8 @@ In this tutorial, we will give you an overview of the Iso-Seq method for PacBio 
 
 # Next
 
-Go to: Home
-
 Go to: PacBio transcriptome with Iso-Seq
 
 Go to: MinION transcriptome
+
+Go back to [[ Table of content | Home#table-of-content ]].

@@ -27,8 +27,8 @@ The output directory contains many files. The most interesting ones are:
 
 # Next
 
-Go to [[ Table of content | Home#table-of-content ]]
-
 Go to tutorial [[ assembly using Miniasm | Assembly miniasm ]]
 
 Finish this section, go to [[ Checkpoint | Checkpoint:-genome-assemnly ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

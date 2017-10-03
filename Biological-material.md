@@ -6,8 +6,8 @@ To make computations faster, we focused on assembling the smallest chromosome of
 
 # Next
 
-Go to [[ Table of content | Home#table-of-content ]].
-
 Go to page with tips, how to do a proper [[ File organization | File organization ]].
 
 If you know everything above, jump to [[ Checkpoint | Checkpoint:-sequencers ]].
+
+Go back to [[ Table of content | Home#table-of-content ]].
