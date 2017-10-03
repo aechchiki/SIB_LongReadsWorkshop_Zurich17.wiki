@@ -10,7 +10,7 @@ Get the data:
 
 ```
 cd $minion_rna
-wget https://drive.switch.ch/index.php/s/184F1Pc5LO3lczS/download
+wget https://drive.switch.ch/index.php/s/184F1Pc5LO3lczS/download -O subsetf5.tar.gz
 ```
 
 # Poretools: extract fastq from fast5
