@@ -48,8 +48,7 @@ In this folder we have several important files (you can take a look inside using
 * scaffolds.fasta - The file containing the sequence assembly scaffolds
 * JMMale.csv - the alignment locations of the markers in the male linkage map "JMMale"
 * JMFemale.csv - the alignment locations of the markers in the male linkage map "JMFemale"
-* JM-2.bed - the merged alignment locations file
-* weights.txt - the "weights" of the maps, i.e. which map to use to infer the correct number of linkage groups in the maps.
+
 
 <b>3.</b> Merge the two linkage maps together:
 ```
@@ -66,7 +65,7 @@ This should give you 5 extra files:
 * JM-2.agp - a genome structure format containing the order and orientations.
 * JM-2.chain - useful for more downstream analyses.
 * chr23.pdf - a pdf output for the analyses.
-* summary.txt - a summary of the stats before and after merging.
+* JM-2.summary.txt - a summary of the stats before and after merging.
 
 All that remains for us to do is pull down the pdf and open it. You will see that there are multiple ordered and oriented scaffolds on this linkage group, and importantly there are several regions where there is a disagreement between the linkage maps. This shows the utility of multiple maps, even if they are maps with made with the same data, programs may differ in their ability to circumvent some types of error. In the Tang et al. (2015) the show much better success when they use two programs to make maps, rather than just one. 
 
