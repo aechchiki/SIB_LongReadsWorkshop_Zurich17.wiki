@@ -15,6 +15,6 @@ Answers can be found [[ here | Checkpoint:-sequencers-answers ]]
 # Next
 
 Go to next section [[ Experimental design | Experimental design ]]
-<!-- Go to next section [[ Read extraction | Read extraction ]] -->
+<!-- Go to next section [[ Read extraction | Read extraction ]] --> .
 
 Go back to [[ Table of content | Home#table-of-content ]].
