@@ -48,8 +48,7 @@ In this folder we have several important files (you can take a look inside using
 * scaffolds.fasta - The file containing the sequence assembly scaffolds
 * JMMale.csv - the alignment locations of the markers in the male linkage map "JMMale"
 * JMFemale.csv - the alignment locations of the markers in the male linkage map "JMFemale"
-* JM-2.bed - the merged alignment locations file
-* weights.txt - the "weights" of the maps, i.e. which map to use to infer the correct number of linkage groups in the maps.
+
 
 <b>3.</b> Merge the two linkage maps together:
 ```
