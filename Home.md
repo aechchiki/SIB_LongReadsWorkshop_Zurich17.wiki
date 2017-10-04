@@ -35,7 +35,7 @@ Go to [[ Practical Information | Practical Information ]]
 * [[ Transcriptome assembly | Transcriptome assembly: introduction ]]
   * [[ TUTORIAL: PacBio Iso-Seq pipeline | PacBio: the Iso-Seq pipeline ]]
   * [[ TUTORIAL: error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]]
-  * [[ Checkpoint | Checkpoint: transcriptome assembly ]]
+  * TODO [[ Checkpoint | Checkpoint: transcriptome assembly ]]
 * [[ Assessing quality of genome assembly | Assessing quality of genome assembly ]]
   * [[ TUTORIAL: Reference-based metrics | Reference-based metrics ]]
   * [[ Continuity metrics | Continuity metrics ]]
@@ -43,7 +43,7 @@ Go to [[ Practical Information | Practical Information ]]
   * [[ Contamination | Contamination ]]
   * TODO : [[ Checkpoint | Checkpoint: Assessing quality of genome assembly ]]
 * TODO : Assessing quality of transcriptome assembly
-  * TODO : Comparison to the reference transcriptome
+  * Comparison to the reference transcriptome
   * TODO : Checkpoint
 * [[ Post-assembly steps | Post-assembly-steps ]]
   * [[ TUTORIAL: Anchoring contigs and scaffolds using linkage maps | Anchoring-contigs-and-scaffolds-using-linkage-maps ]]
