@@ -42,8 +42,9 @@ Go to [[ Practical Information | Practical Information ]]
   * [[ Completeness metrics | Completeness metrics ]]
   * [[ Contamination | Contamination ]]
   * TODO : [[ Checkpoint | Checkpoint: Assessing quality of genome assembly ]]
-* Assessing quality of transcriptome assembly
-  * [[ TUTORIAL: Comparison to the reference transcriptome | Comparison to the reference transcriptome]]
+* [[Assessing quality of transcriptome assembly | Assessing quality of transcriptome assembly]]
+  * [[ TUTORIAL: Align the experimental transcripts to the reference genome | Align the experimental transcripts to the reference genome ]]
+  * [[ TUTORIAL: Compare the experiemental transcripts to the reference annotation | Compare the experiemental transcripts to the reference annotation ]]
   * TODO : Checkpoint
 * [[ Post-assembly steps | Post-assembly-steps ]]
   * [[ TUTORIAL: Anchoring contigs and scaffolds using linkage maps | Anchoring-contigs-and-scaffolds-using-linkage-maps ]]
