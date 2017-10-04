@@ -8,7 +8,7 @@ As for genome assembly, there are [some metrics](https://github.com/trinityrnase
 
 We will use [GMAP](http://research-pub.gene.com/gmap/) as splice-aware aligner suitable for long reads to align the experimental datasets to the reference genome. A splice-aware aligner allows to see the positions to the reference genome directly by mapping RNA-seq reads to the reference genome, not only the transcriptome. This allows to, for example, detect new isoforms other the annotated (constituting the transcriptome).  
 
-The reason why we chose this aligner are mainly two: (1) GMAP appears to be one of the best according to our [benchmark work](https://www.biorxiv.org/content/early/2017/04/11/126656) taking as parameters the accuracy and the speed, and (2) allows to directly save the output in `*.gff` format, which is very handy for comparison to the reference annotation (next section). 
+The reason why we chose this aligner are mainly two: (1) GMAP appears to be one of the best according to our [benchmark work](https://www.biorxiv.org/content/early/2017/04/11/126656) taking as parameters the accuracy and the speed, and (2) allows to directly save the output in GFF format, which is very handy for comparison to the reference annotation (next section). 
 
 First, we need to download the reference genome from Ensembl (you can also use the assembly you built in the genome assembly part):
 ```
@@ -28,7 +28,7 @@ Finally, we can run the alignment:
 gmap -d <gmap_index_name> -D </path/to/genome/> <input_reads> -f gff3_match_cdna > <gmap_output>.gff3
 ```
 
-You shall repeat this on both the `*.fastq` files from PacBio Iso-Seq and the MinION corrected with Canu. 
+You shall repeat this on both the FASTQ files from PacBio Iso-Seq and the MinION corrected with Canu. 
 
 
 # Compare the experiemental transcripts to the reference annotation
@@ -66,4 +66,7 @@ cuffcompare -G -r <reference_gtf>.gtf <gmap_output>.gtf
 # -G: tells cuffcompare that the input experimental GTF file might not come from Cufflinks
 # -r: specifies the reference file
 ```
+
+The files you're interested in are written to `cuffcmp.*`. Go check on them! This [page](http://cole-trapnell-lab.github.io/cufflinks/cuffcompare/#transfrag-class-codes) might be useful to check and understand the output.
+
 
