@@ -13,6 +13,6 @@
 Go to next section [[ Experimental design | Experimental design ]].
 <!-- Go to next section [[ Read extraction | Read extraction ]] -->
 
-Back to [[ Checkpoint | Checkpoint:-sequencers ]],
+Back to [[ Checkpoint | Checkpoint:-sequencers ]].
 
 Go back to [[ Table of content | Home#table-of-content ]].
