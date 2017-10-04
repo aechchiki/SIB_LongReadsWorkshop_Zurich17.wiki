@@ -34,6 +34,12 @@ cd /path/to/<foldername>      # will move to <foldername> with absolute path: /p
 cd ~                          # will move you to your home directory, equivalent of: cd /home/<username>
 ```
 
+To remove a file or a directory, you can use the command `rm`
+```
+rm file                       # will remove the selected file
+rm -r folder/              # will remove the selected folder 
+```
+
 To list the files in a given directory, you can use the command `ls`: this will print a simple list of files and folder names present in the directory from which you execute the command. For a more detailed list, also including e.g., size and permissions, you might want to try `ls -lh`.
 
 ```
