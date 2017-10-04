@@ -4,3 +4,6 @@ Now that you have finalized your assemblies for [[PacBio|PacBio: the Iso Seq pip
 
 As for genome assembly, there are [some metrics](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Transcriptome-Assembly-Quality-Assessment) allowing to assess the quality of your transcriptome, but we're not going in the details here today. As for genome assembly, these metrics can be partitioned into two categories: (1) continuity metrics (e.g., the E90N50 transcript contig length, aka the contig N50 value based on the set of transcripts representing 90% of the expression data) and (2) completeness metrics (e.g., BUSCO to explore completeness according to conserved ortholog content). 
 
+# Align the transcriptome to the reference genome
+
+We will be using [GMAP](http://research-pub.gene.com/gmap/) as splice-aware aligner to align the experimental datasets to the reference genome. The reason why we chose this aligner are mainly two: 
