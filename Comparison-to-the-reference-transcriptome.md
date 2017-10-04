@@ -6,4 +6,26 @@ As for genome assembly, there are [some metrics](https://github.com/trinityrnase
 
 # Align the transcriptome to the reference genome
 
-We will be using [GMAP](http://research-pub.gene.com/gmap/) as splice-aware aligner to align the experimental datasets to the reference genome. The reason why we chose this aligner are mainly two: 
+We will be using [GMAP](http://research-pub.gene.com/gmap/) as splice-aware aligner suitable for long reads to align the experimental datasets to the reference genome. A splice-aware aligner allows to see the positions to the reference genome directly by mapping RNA-seq reads to the reference genome, not only the transcriptome. This allows to, for example, detect new isoforms other the annotated (constituting the transcriptome).  
+
+The reason why we chose this aligner are mainly two: (1) GMAP appears to be one of the best according to our [benchmark work](https://www.biorxiv.org/content/early/2017/04/11/126656) taking as parameters the accuracy and the speed, and (2) allows to directly save the output in `*.gff` format, which is very handy for comparison to the reference annotation (next section). 
+
+First, we need to download the reference genome (or use the one you built in the genome assembly part):
+```
+cd $reference
+wget ftp://ftp.ensemblgenomes.org/pub/metazoa/release-36/fasta/drosophila_melanogaster/dna/Drosophila_melanogaster.BDGP6.dna.chromosome.4.fa.gz
+gunzip -d Drosophila_melanogaster.BDGP6.dna.chromosome.4.fa.gz
+mv Drosophila_melanogaster.BDGP6.dna.chromosome.4.fa Dmel_chr4.fasta
+```
+
+Then, we need to build the GMAP hash index on the reference genome. This will create a subfolder containing the index for your genome in the folder from which you execute the commands:
+```
+gmap_build -d <gmap_index_name> -D <path/to/genome/> > Dmel_chr4.fasta
+```
+
+Finally, we can run the alignment:
+```
+gmap -d <gmap_index_name> -D </path/to/genome/> <input_reads> -f gff3_match_cdna -n 0 > <gmap_output>.gff3
+```
+
+You shall repeat this on both the `*.fastq` files from PacBio Iso-Seq and the MinION corrected with Canu. 
