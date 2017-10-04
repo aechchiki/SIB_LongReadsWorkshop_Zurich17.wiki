@@ -33,8 +33,10 @@ The complete sequence is called a _polymerase read_. After the adapter sequences
 (updated Septembed 2017)
 
 - RSII flowcell has 150,000 ZMWs, Sequel flowcell has 1,000,000 ZMWs;
-- Typical RSII flowcell yield in ~1G base pairs of sequenced nucleotides; Sequel 3 - 5G bp.
-- The average read length is typically > 10k and good runs have some reads >60k
+- Typical RSII flowcell yield in ~1G base pairs of sequenced nucleotides; Sequel 5 - 8 Gbp.
+- A half or reads are longer than 20k and some reads are >60k, when size selection is applied
+
+![PB-length-distribution](http://www.pacb.com/wp-content/uploads/2015/08/SMRT_Technology_Read_Lengths.Spotlight.Read_length.png)
 
 # Next
 
