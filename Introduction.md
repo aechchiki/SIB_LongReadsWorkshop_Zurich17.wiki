@@ -1,17 +1,12 @@
 This workshop is a wiki - a set of cross-linked pages.
+
 Every page has a paragraph "Next", where meaningful pages to visit next are listed.
+
 If you wish to go in whole tutorial, go always to first suggestion in the "Next" paragraph and you will eventually get everywhere.
 
-The workshop is divided in sections listed in [[ Table of content | Home#table-of-content ]]. Each section has it's introductory page, tutorial and explanation pages and finally checkpoint, a page with questions you should be able to answer before you will jump into next section.
+The workshop is divided in sections listed in [[ Table of content | Home#table-of-content ]]. Each section has its own introductory page, tutorial and explanation pages and finally a checkpoint page with questions to which you should be able to answer before you will jump into the next section.
 
-Structure of the Table of content :
-
-* page introducing section
-  * name of page with explanation
-  * TUTORIAL : name of page with hands-on exercises
-  * Checkpoint
-
-Each section will be also introduced by a short presentation by one of [[ assistants | Contributors ]].
+Each section will be also introduced by a short presentation by one of the [[ assistants | Contributors ]].
 
 We wish you a happy hands-on session!
 

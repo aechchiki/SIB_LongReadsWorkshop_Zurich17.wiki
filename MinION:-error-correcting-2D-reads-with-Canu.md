@@ -15,7 +15,7 @@ cd $minion_rna
 wget https://drive.switch.ch/index.php/s/aNgUMK2k74XeFHs/download -O poretools_out.fastq.gz 
 ``` 
 
-We will achieve error correction through three steps: (1) selecting the best reads overlap to use for correction, (2) estimating corrected read length, and (3) generating corrected reads. All this is provided when `canu` is run with the `-corr` parameter.
+We will achieve error correction through three steps: (1) selecting the best reads overlap to use for correction, (2) estimating corrected read length, and (3) generating corrected reads. All this is provided when `canu` is run with the `-correct` parameter.
 
 ```
 canu -correct -p correct -d . genomeSize=61000000 -nanopore-raw <poretools_out>.fastq.gz useGrid=false stopOnReadQuality=false

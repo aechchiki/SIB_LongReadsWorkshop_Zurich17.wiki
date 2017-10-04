@@ -1,6 +1,6 @@
 # You'll be logging to a UNIX-based OS
 
-The server you are using as working platform is based on [Ubuntu Linux](https://en.wikipedia.org/wiki/Ubuntu_(operating_system)): you can use the language [Unix](https://en.wikipedia.org/wiki/Unix) to communicate with it.
+The server you are using as working platform is based on [Ubuntu Linux](https://en.wikipedia.org/wiki/Ubuntu_(operating_system)): you can use [Unix](https://en.wikipedia.org/wiki/Unix) to communicate with it.
 
 We assume that you have some sort of familiarity with Unix, since you had the opportunity to take the [SIBWeb Unix Fundamentals](https://edu.isb-sib.ch/course/view.php?id=82) e-learning module.
 
@@ -34,10 +34,18 @@ cd /path/to/<foldername>      # will move to <foldername> with absolute path: /p
 cd ~                          # will move you to your home directory, equivalent of: cd /home/<username>
 ```
 
-To remove a file or a directory, you can use the command `rm`
+To remove a file or a directory, you can use the command `rm`. Please be aware that once you remove a file/directory, this one cannot be recovered anymore (it's not like a bin in GUI).
+
 ```
 rm file                       # will remove the selected file
 rm -r folder/                 # will remove the selected folder 
+```
+
+To rename a file or a directory, you can use the command `mv`. This command can also be used to move a file through directories.
+
+```
+mv file new_file              # will rename file to new_file
+mv file ../                   # will move file to the higher level directory 
 ```
 
 To list the files in a given directory, you can use the command `ls`: this will print a simple list of files and folder names present in the directory from which you execute the command. For a more detailed list, also including e.g., size and permissions, you might want to try `ls -lh`.
@@ -51,6 +59,12 @@ To download data from the internet given the location on a web server, you can u
 
 ```
 wget <url>
+```
+
+To copy some files from a remote host (e.g., the Amazon machine) to the local host (e.g., your PC), you can use the the command `scp` - it uses ssh for data transfer and provides the same authentication as `ssh`.
+
+```
+scp username@remotehost:/path/to/file.txt /path/to/local/folder 
 ```
 
 # A very cool feature: manual pages
@@ -74,6 +88,6 @@ Don't hesitate to learn more about Unix commands using man pages!
 
 # Next
 
-[[ Start tutorial | Introduction ]]
+[[ Start tutorial | Introduction ]].
 
 Go back to [[ Table of content | Home#table-of-content ]].

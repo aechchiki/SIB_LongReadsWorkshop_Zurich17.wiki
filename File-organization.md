@@ -12,9 +12,9 @@ For our tutorial, we suggest you to use a nested organization per sequencing tec
  /scripts
 ```
 
-If you need to refresh your unix knowledge you can take a look on [[Unix: useful tips|Unix: useful tips]].
+If you need to refresh your Unix knowledge you can take a look on [[Unix: useful tips|Unix: useful tips]].
 
-The ideal use of this nested organization would be to navigate to the corresponding sub-folder when you're dealing with that particular kind of data. For example, if you are working on genome assembly from PacBio reads, you will change directory to the corresponding sub-folder before executing any commands about this topic:
+The ideal use of this nested organization would be to navigate to the corresponding sub-folder when you are dealing with that particular kind of data. For example, if you are working on genome assembly from PacBio reads, you will change directory to the corresponding sub-folder before executing any commands about this topic:
 
 ```
 cd ~/pacbio/dna
@@ -24,18 +24,18 @@ cd ~
 
 # Write commands into scripts
 
-You should keep a close track on what exactly you are doing.
-We recommend to save all the executed commands into text files - scripts.
-The command line language we will use in this tutorial is bash.
+We suggest you to keep a close track on what exactly you are doing. Thus, we recommend you to save all the executed commands into text files or scripts. The command line language we will use in this tutorial is bash.
 
-To create your source script on server, simply use your favorite text editor - as suggestion, use vim:
+To create your source script on server, simply use your favorite text editor - as suggestion, use [vim](https://en.wikipedia.org/wiki/Vim_(text_editor)):
 
 ```
 cd ~/scripts
 vim <script_name>.sh
 ```
 
-Some notes about [vim](https://en.wikipedia.org/wiki/Vim_(text_editor)). This text editor comes in two modes: *command* and *insert* mode. You can distinguish these modes by the footer at the very bottom of your file - it will display `-- INSERT --` if you are in *insert* mode. All you need to keep in mind for this tutorial is the following:
+Some notes about vim. 
+
+Vim comes in two modes: *command* and *insert* mode. You can distinguish these modes by the footer at the very bottom of your file - it will display `-- INSERT --` if you are in *insert* mode. All you need to keep in mind for this tutorial is the following:
 * you should use *insert mode* to modify your file content, and *command mode* to save the file and exit the editor
 * to enter the insert mode, press `i`: this allows you to insert text at the cursor position
 * to delete text when in insert mode, just press `return` key (as you would normally do on a GUI editor)

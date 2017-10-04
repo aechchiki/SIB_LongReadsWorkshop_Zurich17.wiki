@@ -6,8 +6,8 @@ In this tutorial, we will give you an overview of the Iso-Seq method for PacBio 
 
 # Next
 
-Go to tutorial [[ PacBio Iso-Seq pipeline | PacBio: the Iso-Seq pipeline ]]
+Go to tutorial [[ PacBio Iso-Seq pipeline | PacBio: the Iso-Seq pipeline ]].
 
-Go to tutorial [[ Error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]]
+Go to tutorial [[ Error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]].
 
 Go back to [[ Table of content | Home#table-of-content ]].

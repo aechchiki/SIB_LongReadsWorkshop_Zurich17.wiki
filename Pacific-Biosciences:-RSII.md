@@ -40,12 +40,12 @@ The complete sequence is called a _polymerase read_. After the adapter sequences
 
 # Next
 
-Learn about [[ Oxford Nanopore Technologies: MinION | Oxford Nanopore Technologies: MinION ]]
+Learn about [[ Oxford Nanopore Technologies: MinION | Oxford Nanopore Technologies: MinION ]].
 
 Find out what [[ Biological material | Biological material ]] we will be working with.
 
-Go to page with tips, how to do a proper [[ File organization | File organization ]]
+Go to page with tips, how to do a proper [[ File organization | File organization ]].
 
-If you know everything above, jump to [[ Checkpoint | Checkpoint:-sequencers ]]
+If you know everything above, jump to [[ Checkpoint | Checkpoint:-sequencers ]].
 
 Go back to [[ Table of content | Home#table-of-content ]].

@@ -14,16 +14,16 @@ We then run the Iso-Seq pipeline on the three fractions, separately, and then me
 
 # But, what's the Iso-Seq pipeline?
 
-The Iso-Seq pipeline is a set of software developed by PacBio that allows to go from raw reads (in `*.bax.h5/*.bas.h5` format) and generate the high-confidence transcriptome.
+The Iso-Seq pipeline is a set of software developed by PacBio that allows to go from raw reads (in bax.h5/bas.h5 format) and generate the high-confidence transcriptome.
 
 Here's an overview of it:
 
 ![iso-seq](https://image.slidesharecdn.com/201407114etsengercc2-140817222134-phpapp02/95/20140711-4-etsengercc20workshop-4-638.jpg?cb=1408342574)
 
-1. In the first step, subreads are assembled generating Reads Of Insert (ROI), the single highest quality consensus per insert, and saved to `*.fastq` format.
+1. In the first step, subreads are assembled generating Reads Of Insert (ROI), the single highest quality consensus per insert, and saved to fastq format.
 2. In the second step ("Classify"), the ROI were determined as full-length non-chimeric (FL) or non full-length (nFL), depending on the presence or not of both 5' and 3' primers at the read ends.
 3. In the third step ("Cluster"), the FL ROIs were fed into **ICE** (Iterative Clustering and Error correction) to generate clusters of isoforms, while nFL reads were attributed to the clusters a posteriori.
-4. In the fourth step, the clusters were polished using **Quiver**: the final transcript isoform consensus was generated, and saved in `*.fastq` format.
+4. In the fourth step, the clusters were polished using **Quiver**: the final transcript isoform consensus was generated, and saved in fastq format.
 
 
 # What is the output of the Iso-Seq pipeline?
@@ -43,6 +43,6 @@ wget https://drive.switch.ch/index.php/s/fhH7oLIQ95EGuPt/download -O pacbioIS_su
 
 # Next
 
-Go to tutorial [[ Error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]]
+Go to tutorial [[ Error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]].
 
 Go back to [[ Table of content | Home#table-of-content ]].

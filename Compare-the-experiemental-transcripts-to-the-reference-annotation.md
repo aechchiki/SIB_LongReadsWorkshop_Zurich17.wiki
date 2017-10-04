@@ -34,3 +34,10 @@ cuffcompare -G -r <reference_gtf>.gtf <gmap_output>.gtf
 
 The files you're interested in are written to `cuffcmp.*`. Go check on them! This [page](http://cole-trapnell-lab.github.io/cufflinks/cuffcompare/#transfrag-class-codes) might be useful to check and understand the output.
 
+# Next
+
+Go to tutorial [[ Align the experimental transcripts to the reference genome | Align the experimental transcripts to the reference genome ]].
+
+Go to [[ checkpoint | Checkpoint: Transcriptome]]
+
+Go back to [[ Table of content | Home#table-of-content ]].

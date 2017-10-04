@@ -12,8 +12,8 @@ Click on links corresponding to your name: `ssh terminal` for terminal window an
 
 # Next
 
-Go to [[ Unix: useful tips | Unix: useful tips ]]
+Go to [[ Unix: useful tips | Unix: useful tips ]].
 
-Jump to [[ Start tutorial | Introduction ]]
+Jump to [[ Start tutorial | Introduction ]].
 
 Go back to [[ Table of content | Home#table-of-content ]].
