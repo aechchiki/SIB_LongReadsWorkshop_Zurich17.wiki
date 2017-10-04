@@ -28,6 +28,13 @@ The complete sequence is called a _polymerase read_. After the adapter sequences
 
 ![PB-reads](http://files.pacb.com/software/smrtanalysis/2.2.0/doc/smrtportal/help/!SSL!/Webhelp/3Part_Reads_Def.png)
 
+# PacBio in numbers
+
+(updated Septembed 2017)
+
+- RSII flowcell has 150,000 ZMWs, Sequel flowcell has 1,000,000 ZMWs;
+- Typical RSII flowcell yield in ~1G base pairs of sequenced nucleotides; Sequel 3 - 5G bp.
+- The average read length is typically > 10k and good runs have some reads >60k
 
 # Next
 
