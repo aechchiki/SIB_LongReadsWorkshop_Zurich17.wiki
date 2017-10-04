@@ -1,7 +1,3 @@
-# Test your knowledge
-
-This is a self checkpoint.
-
 # Reads extraction: MinION
 
 You should be able to answer these questions if you successfully completed tutorial [[ Extraction of MinION reads | MinION HDF: fast5]].
@@ -27,6 +23,6 @@ You should be able to answer these questions if you successfully completed tutor
 
 # Next
 
-Go to next section [[ Genome assembly | Genome assembly ]]
+Go to next section [[ Genome assembly | Genome assembly ]].
 
 Go back to [[ Table of content | Home#table-of-content ]].
