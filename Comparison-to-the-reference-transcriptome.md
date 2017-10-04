@@ -6,7 +6,7 @@ As for genome assembly, there are [some metrics](https://github.com/trinityrnase
 
 # Align the transcriptome to the reference genome
 
-We will use [GMAP](http://research-pub.gene.com/gmap/) as splice-aware aligner suitable for long reads to align the experimental datasets to the reference genome. A splice-aware aligner allows to see the positions to the reference genome directly by mapping RNA-seq reads to the reference genome, not only the transcriptome. This allows to, for example, detect new isoforms other the annotated (constituting the transcriptome).  
+We will use [GMAP](http://research-pub.gene.com/gmap/) as splice-aware aligner suitable for long reads to align the experimental datasets to the reference genome. A splice-aware aligner allows to see the positions to the reference genome directly by mapping RNA-seq reads to the reference genome, not only the transcriptome. This allows to, for example, detect new isoforms other than the annotated (constituting the transcriptome).  
 
 The reason why we chose this aligner are mainly two: (1) GMAP appears to be one of the best according to our [benchmark work](https://www.biorxiv.org/content/early/2017/04/11/126656) taking as parameters the accuracy and the speed, and (2) allows to directly save the output in GFF format, which is very handy for comparison to the reference annotation (next section). 
 
