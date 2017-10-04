@@ -42,7 +42,7 @@ Go to [[ Practical Information | Practical Information ]]
   * [[ Completeness metrics | Completeness metrics ]]
   * [[ Contamination | Contamination ]]
   * TODO : [[ Checkpoint | Checkpoint: Assessing quality of genome assembly ]]
-* TODO : Assessing quality of transcriptome assembly
+* Assessing quality of transcriptome assembly
   * [[ TUTORIAL: Comparison to the reference transcriptome | Comparison to the reference transcriptome]]
   * TODO : Checkpoint
 * [[ Post-assembly steps | Post-assembly-steps ]]
