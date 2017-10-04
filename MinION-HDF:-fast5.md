@@ -18,7 +18,17 @@ cd $minion_rna
 wget https://drive.switch.ch/index.php/s/184F1Pc5LO3lczS/download -O subsetf5.tar.gz
 ```
 
-You can extract the dataset you just downloaded using [poretools](https://github.com/arq5x/poretools), a toolkit for working with sequencing data from MinION. The usage is detailed in the [documentation](https://poretools.readthedocs.io/en/latest/).
+You can extract the `*tar.gz` file you just downloaded with the command (the reads will be extracted to: `./subsetf5/`):
+
+```
+tar -xzvf subsetf5.tar.gz
+# x for: eXtract
+# z for: Zip
+# v for: Verbose
+# f for: Finalize
+```
+
+You can extract the reads from `*.fast5` to `*.fastq` format using [poretools](https://github.com/arq5x/poretools), a toolkit for working with sequencing data from MinION. The usage is detailed in the [documentation](https://poretools.readthedocs.io/en/latest/).
 
 Good software generally comes with good documentation. To access the (not always comprehensive) command-line documentation, invoke the command using the `-h` / `--help` flag :
 
