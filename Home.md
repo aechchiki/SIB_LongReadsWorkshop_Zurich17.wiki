@@ -43,7 +43,7 @@ Go to [[ Practical Information | Practical Information ]]
   * [[ Contamination | Contamination ]]
   * TODO : [[ Checkpoint | Checkpoint: Assessing quality of genome assembly ]]
 * TODO : Assessing quality of transcriptome assembly
-  * Comparison to the reference transcriptome
+  * [[ TUTORIAL: Comparison to the reference transcriptome | Comparison to the reference transcriptome]]
   * TODO : Checkpoint
 * [[ Post-assembly steps | Post-assembly-steps ]]
   * [[ TUTORIAL: Anchoring contigs and scaffolds using linkage maps | Anchoring-contigs-and-scaffolds-using-linkage-maps ]]
