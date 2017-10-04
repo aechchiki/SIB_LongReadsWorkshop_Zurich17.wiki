@@ -18,17 +18,22 @@ gunzip -d Drosophila_melanogaster.BDGP6.dna.chromosome.4.fa.gz
 mv Drosophila_melanogaster.BDGP6.dna.chromosome.4.fa Dmel_chr4.fasta
 ```
 
-Then, we need to build the GMAP hash index on the reference genome. This will create a subfolder containing the index for your genome in the folder from which you execute the commands:
+Then, we need to build the GMAP hash index on the reference genome. This will create a subfolder containing the index for your genome within the folder from which you execute the commands:
 ```
 gmap_build -d <gmap_index_name> -D <path/to/genome/> Dmel_chr4.fasta
+# -d: string for the index name
+# -D: path to the genome to be indexed
 ```
 
 Finally, we can run the alignment:
 ```
 gmap -d <gmap_index_name> -D </path/to/genome/> <input_reads> -f gff3_match_cdna > <gmap_output>.gff3
+# -d: string for the index name
+# -D: path to the genome to be indexed
+# -f: specifies the output format, in our case gff3
 ```
 
-You shall repeat this on both the FASTQ files from PacBio Iso-Seq and the MinION corrected with Canu. 
+You shall repeat this on both the `fastq` files from PacBio Iso-Seq and the MinION corrected with Canu. 
 
 
 # Compare the experiemental transcripts to the reference annotation
