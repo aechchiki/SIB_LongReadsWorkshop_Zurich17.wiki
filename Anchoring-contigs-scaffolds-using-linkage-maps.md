@@ -69,9 +69,11 @@ This should give you 5 extra files:
 
 Take a look at JM-2.summary.txt using `less`. You can see that stats are given per linkage map (top table) and then for the consensus (bottom table). 
 
-We can also pull down the pdf and open it. You will see that there are multiple ordered and oriented scaffolds on this linkage group, and importantly there are several regions where there is a disagreement between the linkage maps. This shows the utility of multiple maps, even if they are maps with made with the same data, programs may differ in their ability to circumvent some types of error. In the Tang et al. (2015) the show much better success when they use two programs to make maps, rather than just one. 
+We can take a look at the Chr23.pdf (see below).
 
 [[https://github.com/DanJeffries/SIB_LR_workshop/blob/master/yellow-catfish/ALLMAPS_example.png]]
+
+You will see that there are multiple ordered and oriented scaffolds on this linkage group, and importantly there are several regions where there is a disagreement between the linkage maps. This shows the utility of multiple maps, even if they are maps with made with the same data, programs may differ in their ability to circumvent some types of error. In the Tang et al. (2015) the show much better success when they use two programs to make maps, rather than just one. 
 
 Although we won't go into this here, ALLMAPS also contains modules which can estimate the length of the gaps of between sequence scaffolds, and also importantly, to potentially split chimeric contigs that result from errors in the sequence assembly - particularly in highly repetitive genomes. For more details on this and ALLMAPS in general check out the [ALLMAPS github page](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS).
 
