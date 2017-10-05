@@ -35,14 +35,10 @@ cd $pacbio_rna
 wget https://drive.switch.ch/index.php/s/fhH7oLIQ95EGuPt/download -O pacbioIS_subset.tar.gz
 ```
 
-## Questions
-
-* How many transcripts are in this dataset?
-* How long is the shortest isoform? And the longest?
-* Can you find the ICE cluster ID? [Hint](https://github.com/PacificBiosciences/cDNA_primer/wiki/RS_IsoSeq-(v2.3)-Tutorial-%232.-Isoform-level-clustering-(ICE-and-Quiver))
-
 # Next
 
 Go to tutorial [[ Error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]].
+
+Go to [[Checkpoint|Checkpoint: transcriptome assembly ]].
 
 Go back to [[ Table of content | Home#table-of-content ]].

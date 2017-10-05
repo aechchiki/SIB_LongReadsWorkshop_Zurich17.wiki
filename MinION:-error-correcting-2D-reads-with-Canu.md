@@ -38,6 +38,6 @@ wget https://drive.switch.ch/index.php/s/15CrVZKlo2ZOHaN/download -O corrected.f
 
 # Next
 
-Go back to tutorial [[ Error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]].
+Go to [[Checkpoint|Checkpoint: transcriptome assembly ]].
 
 Go back to [[ Table of content | Home#table-of-content ]].
