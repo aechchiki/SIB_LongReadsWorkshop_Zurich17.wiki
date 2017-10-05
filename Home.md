@@ -10,6 +10,8 @@ Go to [[ Practical Information | Practical Information ]]
 
 # Table of content
 
+### Day one
+
 * [[ Contributors | Contributors ]]
 * [[ Practical Information | Practical Information ]]
   * [[ How to connect to the computing platform | How to connect to the computing platform ]]
@@ -36,6 +38,9 @@ Go to [[ Practical Information | Practical Information ]]
   * [[ TUTORIAL: PacBio Iso-Seq pipeline | PacBio: the Iso-Seq pipeline ]]
   * [[ TUTORIAL: error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]]
   * [[ Checkpoint | Checkpoint: transcriptome assembly ]]
+
+### Day one
+
 * [[ Assessing quality of genome assembly | Assessing quality of genome assembly ]]
   * [[ TUTORIAL: Reference-based metrics | Reference-based metrics ]]
   * [[ Continuity metrics | Continuity metrics ]]
