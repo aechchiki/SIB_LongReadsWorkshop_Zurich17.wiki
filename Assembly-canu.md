@@ -24,7 +24,7 @@ usage:   canu [-correct | -trim | -assemble | -trim-assemble] \
                -d <assembly-directory> \
                genomeSize=<number>[g|m|k] \
                -maxThreads=2 \
-               useGrid=false
+               useGrid=false \
               [other-options] \
               [-pacbio-raw |
                -pacbio-corrected |
