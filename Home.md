@@ -39,7 +39,7 @@ Go to [[ Practical Information | Practical Information ]]
   * [[ TUTORIAL: error correcting MinION 2D reads with Canu | MinION: error correcting 2D reads with Canu ]]
   * [[ Checkpoint | Checkpoint: transcriptome assembly ]]
 
-### Day one
+### Day two
 
 * [[ Assessing quality of genome assembly | Assessing quality of genome assembly ]]
   * [[ TUTORIAL: Reference-based metrics | Reference-based metrics ]]
