@@ -15,4 +15,12 @@ sudo quast.py -o <name of output dir>
 
 # Next
 
+Read about [[ Continuity metrics | Continuity metrics ]].
+
+Read about [[ Completeness metrics | Completeness metrics ]].
+
+Read about [[ Contamination | Contamination ]].
+
+Finish this section, go to [[ Checkpoint | Checkpoint: Assessing quality of genome assembly ]]
+
 Go back to [[ Table of content | Home#table-of-content ]].
