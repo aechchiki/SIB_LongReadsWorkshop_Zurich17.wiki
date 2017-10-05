@@ -6,18 +6,23 @@ This is a self checkpoint.
 
 You should be able to answer these questions if you read introduction to this section [[ Genome assembly | Genome assembly ]].
 
-<!--  just for syntax -->
-<!-- * Are you familiar with the fastq format? What does each line correspond to? [Hint](https://en.wikipedia.org/wiki/FASTQ_format) -->
+* What are three main steps of long read assembly? [hint](http://www.cs.jhu.edu/~langmea/resources/lecture_notes/assembly_olc.pdf)
 
+* What is the computational bottleneck?
 
-# Miniasm
+* What are aspects of genome that should help you  decide which algorithm to use for assembly?
 
-You should be able to answer these questions if you successfully completed tutorial [[ assembly using Miniasm | Assembly miniasm ]].
+# Canu and Miniasm
 
-# Canu
+You should be able to answer these questions if you successfully completed tutorial [[ assembly using Canu | Assembly canu ]] and [[ assembly using Miniasm | Assembly miniasm ]].
 
-You should be able to answer these questions if you successfully completed tutorial [[ assembly using Canu | Assembly canu ]].
+* What is the extra step in `Canu` besides OLC?
 
+* What is the omitted step  in `Miniasm` assembly? Are you aware of a tool to calculate the omitted step?
+
+* Which of the assembler was faster? Can you guess why?
+
+Answers can be found [[ here | Checkpoint:-genome-assembly-answers ]]
 
 # Next
 

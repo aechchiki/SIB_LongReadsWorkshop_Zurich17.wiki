@@ -2,7 +2,7 @@ The goal is to assemble chromosome four of _D. melanogaster_ using raw PacBio re
 
 ## Canu
 
-`Canu` is currently one of leading assemblers, it was used for the assembly of [domestic goat genome](http://www.nature.com/ng/journal/v49/n4/full/ng.3802.html). Canu has very decent [documentation](http://canu.readthedocs.org/). For details of the method you can take a look on the [paper](http://genome.cshlp.org/content/27/5/722).
+`Canu` is currently one of leading assemblers, it was used for the assembly of [domestic goat genome](http://www.nature.com/ng/journal/v49/n4/full/ng.3802.html). Canu has very decent [documentation](http://canu.readthedocs.org/). For details of the method you can take a look on the [paper](http://genome.cshlp.org/content/27/5/722). Besides the classical OLC steps, Canu performs a error correction of reads before the assembly by aligning a subset of long reads to longest ~40x of the input data. Computation wise it is like one extra Overlap step.
 
 ## Data to assemble
 
@@ -15,7 +15,7 @@ wget -O ~/pacbio/dna/dmel_ch4_reads.fastq.gz ftp://ftpmrr.unil.ch/LongReadWorksh
 
 # Running of assembly
 
-Choose the appropriate parameters to run Canu and run it. The assembly will take about an hour. You can use two cores (parameter `-maxThreads=2`) and you would like to disable cluster option, since we compute on a single Amazon server set off the option to compute on cluster `useGrid=false`. This specifications should be for your project discussed with a local computing guru.
+Choose the appropriate parameters to run Canu and run it. The assembly will take about an hour. You can use two cores (parameter `-maxThreads=2`) and you would like to disable cluster option, since we compute on a single Amazon server set off the option to compute on cluster `useGrid=false`. This specifications should be for your project discussed with a local computing guru. The parameters that are in square brackets `[]` are optional, symbol `|` stands for "or".
 
 ```
 usage:   canu [-correct | -trim | -assemble | -trim-assemble] \
