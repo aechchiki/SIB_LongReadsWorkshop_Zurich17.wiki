@@ -9,7 +9,7 @@ or some combination of these.
 
 ![blobplot](https://pbs.twimg.com/media/DKLNEfUWsAYHvaH.jpg)
 
-Within a plot is usually apparent if an obvious contamination was in the assembly or not. The example picture shows very clear separation of three gnomes in the bacterial genome assembly.
+Within a plot is usually apparent if an obvious contamination was in the assembly or not. The example picture shows very clear separation of three gnomes in the originally intended assembly of a single strand.
 
 There is also a tool [Anvi’o](http://merenlab.org/software/anvio/) focused on metagenomic assemblies.
 
