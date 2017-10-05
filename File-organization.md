@@ -1,3 +1,13 @@
+## Colour your terminal
+
+We like colours. We have prepared a small script that will just colour your prompt, to run it, just execute
+
+```
+source workshop_shared_ro/.profile
+```
+
+## Files
+
 Organization is important to avoid getting lost in your data.
 
 For our tutorial, we suggest you to use a nested organization per sequencing technology, for example like follows:
@@ -33,7 +43,7 @@ cd ~/scripts
 vim <script_name>.sh
 ```
 
-Some notes about vim. 
+Some notes about vim.
 
 Vim comes in two modes: *command* and *insert* mode. You can distinguish these modes by the footer at the very bottom of your file - it will display `-- INSERT --` if you are in *insert* mode. All you need to keep in mind for this tutorial is the following:
 * you should use *insert mode* to modify your file content, and *command mode* to save the file and exit the editor
