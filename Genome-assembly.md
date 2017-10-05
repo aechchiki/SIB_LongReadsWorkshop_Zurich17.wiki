@@ -23,6 +23,8 @@ The Layout step simplify a graph build of read overlaps and find the path though
 
 The consensus step calls a consensus nucleotide sequence of contigs, otherwise the final assembly would have approximately error rate of raw reads. One of the assemblers we will use (Miniasm) skips this step to speed up the process.
 
+We made a very incomplete small guide in choice of assemblers, see the page [[Choice of assembler | Choice-of-assembler]], but note that software change a lot and this list is based on very limited experience.
+
 # Next
 
 Go to tutorial [[ assembly using Canu | Assembly canu ]].

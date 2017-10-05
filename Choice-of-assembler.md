@@ -9,3 +9,14 @@ The important genomic features that will will affect the choice are genome size,
 | Miniasm   | any            | low            | easy to install, super fast to run               | not that accurate     |
 
 It is important to mention that for different genomes you might need to consider replacing one of the Overlap-Layout-Consensus steps by an alternative approach that suits to your genome.
+
+
+# Next
+
+Go to tutorial [[ assembly using Canu | Assembly canu ]].
+
+Go to tutorial [[ assembly using Miniasm | Assembly miniasm ]].
+
+Go back to introduction to [[ Genome Assembly | Genome-assemnly ]]
+
+Go back to [[ Table of content | Home#table-of-content ]].
