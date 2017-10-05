@@ -26,10 +26,10 @@ usage:   canu [-correct | -trim | -assemble | -trim-assemble] \
                -maxThreads=2 \
                useGrid=false \
               [other-options] \
-              [-pacbio-raw |
+              <-pacbio-raw |
                -pacbio-corrected |
                -nanopore-raw |
-               -nanopore-corrected] read_file.fastq.gz
+               -nanopore-corrected> read_file.fastq.gz
 ```
 
 A default `Canu` run produces usually high quality assembly, example of a command that was used for testing can be found [ here | canu_command ].
