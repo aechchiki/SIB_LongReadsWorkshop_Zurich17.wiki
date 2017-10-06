@@ -36,6 +36,6 @@ The files you're interested in are written to `cuffcmp.*`. Go check on them! Thi
 
 # Next
 
-Go to [[ checkpoint | Checkpoint: Transcriptome]]
+Go to [[ checkpoint | Checkpoint: Transcriptome]].
 
 Go back to [[ Table of content | Home#table-of-content ]].
