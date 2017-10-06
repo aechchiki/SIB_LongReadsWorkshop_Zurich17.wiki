@@ -23,4 +23,8 @@ You should be able to answer these questions if you successfully completed the s
 
 # Next
 
+Go to next section [[ Post assembly steps| Post assembly steps]].
+
 Go back to [[ Table of content | Home#table-of-content ]].
+
+
