@@ -32,7 +32,7 @@ usage:   canu [-correct | -trim | -assemble | -trim-assemble] \
                -nanopore-corrected> read_file.fastq.gz
 ```
 
-A default `Canu` run produces usually high quality assembly, example of a command that was used for testing can be found [ here | canu_command ].
+A default `Canu` run produces usually high quality assembly, example of a command that was used for testing can be found [[ here | canu_command ]].
 However, there are still a lot of parameters that are possible to tweak. For example if we desire to assemble haplotypes separately of if we want to smash them together, we can alternate the error correction process.
 
 ⚠ There is a brilliant [section in documentation](http://canu.readthedocs.io/en/latest/faq.html#what-parameters-can-i-tweak) about parameter tweaking.
