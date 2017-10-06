@@ -26,3 +26,11 @@ gmap -d <gmap_index_name> -D </path/to/genome/> <input_reads> -f gff3_match_cdna
 ```
 
 You shall repeat this on both the `fastq` files from PacBio Iso-Seq and the MinION corrected with Canu. 
+
+# Next
+
+Go to tutorial [[ Compare the experimental transcripts to the reference annotation | Compare the experiemental transcripts to the reference annotation ]].
+
+Go to [[ checkpoint | Checkpoint: Transcriptome]].
+
+Go back to [[ Table of content | Home#table-of-content ]].
