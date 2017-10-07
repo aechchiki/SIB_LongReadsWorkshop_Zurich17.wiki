@@ -1,14 +1,10 @@
-*When?* October 5th & 6th, 2017
+This tutorial was created for [SIB workshop Bioinformatics of Long Read Sequencing](https://www.sib.swiss/training/course/2017-11-longreads), that took place in October 2017 at University of Zürich.
 
-*Where?* [Irchel Campus](http://www.uzh.ch/en/about/info/sites/irchel.html), University of Zürich, CH-8057 Zürich
-
-*What?* [SIB training event](https://www.sib.swiss/training/course/2017-11-longreads), Bioinformatics of Long Reads Sequencing, Hands-on session.
-
-⚠ If you are a student who needs to validate the ECTS for this course, please come see one of the assistants so we can organize a short question-answers session.
+The tutorial have all the explanation, data and docker image linked, therefore it might be valuable resource for all beginners to analysis of Long Read data. 
 
 # Next
 
-Go to [[ How to connect to the computing platform | How to connect to the computing platform ]].
+Go to [[ Run docker image | Run docker image ]].
 
 Go to [[ Unix: useful tips | Unix: useful tips ]].
 
