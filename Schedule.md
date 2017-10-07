@@ -24,10 +24,10 @@ In this session, the participants will interpret assemblies they have computed o
 * 09:00 - 09:15 --- Daniel: reminder of Day 1, general introduction to Day 2.
 * 09:15 - 10:00 --- Kamil: Assessing quality of genome assembly.
 * 10:00 - 10:15 --- Coffee break.
-* 10:15 - 11:00 --- Daniel: Post-genome assembly steps.
+* 10:15 - 11:00 --- Amina: Post-transcriptome assembly steps.
 * 11:00 - 11:15 --- Coffee break.
-* 11:15 - 12:15 --- Amina: Post-transcriptome assembly steps.
-* 12:15 - 12:30 --- Daniel: General overview.
+* 11:15 - 12:15 --- Daniel: Post-genome assembly steps.
+* 12:15 - 12:30 --- Everybody: General overview.
 
 # Next
 

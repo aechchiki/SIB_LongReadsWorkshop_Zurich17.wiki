@@ -36,8 +36,6 @@ The files you're interested in are written to `cuffcmp.*`. Go check on them! Thi
 
 # Next
 
-Go to tutorial [[ Align the experimental transcripts to the reference genome | Align the experimental transcripts to the reference genome ]].
-
-Go to [[ checkpoint | Checkpoint: Transcriptome]]
+Go to [[ checkpoint | Checkpoint: Transcriptome]].
 
 Go back to [[ Table of content | Home#table-of-content ]].
